@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Các gói – Hướng dẫn Btass</title>
+<link rel="icon" href="favicon.png">
+<meta name="theme-color" content="#ffffff">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="style.css">
+<script src="search-index.js" defer></script>
+<script src="guide.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#content">Bỏ qua, tới nội dung</a>
+<header class="topbar">
+  <button class="icon-btn menu-btn" type="button" aria-label="Mở danh mục" aria-controls="sidebar" aria-expanded="false"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+  <a class="brand" href="index.html"><img src="logo.png" alt="" width="24" height="24"><span class="brand-name">Btass</span><span class="brand-sub">Hướng dẫn</span></a>
+  <button class="icon-btn search-icon" type="button" data-search aria-label="Tìm kiếm"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m20 20-4.2-4.2"/></svg></button>
+</header>
+<div class="layout">
+  <aside class="sidebar" id="sidebar" aria-label="Danh mục hướng dẫn">
+    <button class="search-trigger" type="button" data-search><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m20 20-4.2-4.2"/></svg><span>Tìm kiếm</span><kbd data-kbd>Ctrl K</kbd></button>
+    <nav class="nav">
+      <div class="nav-group"><p class="nav-label">Bắt đầu</p><ul><li><a href="index.html">Bạn là ai?</a></li><li><a href="bat-dau.html">Bắt đầu</a></li><li><a href="cac-goi.html" class="on" aria-current="page">Các gói</a></li></ul></div>
+      <div class="nav-group"><p class="nav-label">Ghi sổ bằng Danh bạ</p><ul><li><a href="danh-ba.html">Khách &amp; Chủ</a></li><li><a href="du-chuan.html">Dư chuẩn</a></li><li><a href="ty-le.html">Tỷ lệ</a></li><li><a href="cai-dat-tin.html">Cài đặt tin</a></li></ul></div>
+      <div class="nav-group"><p class="nav-label">Nhận tin tự động</p><ul><li><a href="bot.html">Bot</a></li><li><a href="telegram.html">Bot Telegram</a></li></ul></div>
+      <div class="nav-group"><p class="nav-label">Xem kết quả, cài đặt</p><ul><li><a href="ket-qua.html">Kết quả xổ số</a></li><li><a href="cai-dat.html">Cài đặt</a></li></ul></div>
+    </nav>
+    <p class="sidebar-foot">Cần hỗ trợ? <a href="https://t.me/btasshelp">Telegram @btasshelp</a></p>
+  </aside>
+  <div class="scrim" data-close-drawer></div>
+  <main id="content" class="content">
+    <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="index.html">Hướng dẫn</a><span class="sep" aria-hidden="true">/</span><span>Bắt đầu</span><span class="sep" aria-hidden="true">/</span><span aria-current="page">Các gói</span></nav>
+    <article class="prose">
+<h1>Các gói</h1>
+<p class="lead">Mỗi tài khoản có tối đa hai gói, hạn tính riêng: <b>Gói thường</b> để ghi sổ, <b>Gói Bot</b> để dùng Bot.
+Hết hạn bạn vẫn đăng nhập và xem được dữ liệu cũ, không mất gì.</p>
+
+<h2 id="so-sanh">So sánh nhanh</h2>
+<div class="table-wrap"><table>
+<tr><th>Việc</th><th>Không gói</th><th>Gói thường</th><th>Thêm Gói Bot</th></tr>
+<tr><td>Xem tin, kết quả, Tổng kết</td><td>✓</td><td>✓</td><td>✓</td></tr>
+<tr><td>Thêm, sửa khách, chủ</td><td>✗</td><td>✓</td><td>✓</td></tr>
+<tr><td>Nhập, sửa, chuyển tin</td><td>✗</td><td>✓</td><td>✓</td></tr>
+<tr><td>Dư chuẩn, Còn nợ</td><td>✗</td><td>✓</td><td>✓</td></tr>
+<tr><td>Gửi tin vào Bot của chủ</td><td>✓</td><td>✓</td><td>✓</td></tr>
+<tr><td>Tạo Bot</td><td>✗</td><td>1 Bot, thử 7 ngày</td><td>Theo gói</td></tr>
+</table></div>
+<p>✓ làm được, ✗ không làm được. <b>Thêm Gói Bot</b> là có cả Gói thường lẫn Gói Bot. Bot gồm Bot trong app và Bot Telegram.
+Trong app, Gói thường còn có tên <b>Gói Người Chơi</b>, Gói Bot còn có tên <b>Gói Nâng cao</b> hay <b>Gói Đặc Biệt</b>.</p>
+
+<h2 id="khong-goi">Chưa có gói</h2>
+<section class="box">
+<ul>
+  <li>Đăng nhập được, mở được mọi màn hình để xem.</li>
+  <li>Không thêm, không sửa được gì: bấm <b class="ui">Lưu</b> hay <b class="ui">Xác nhận</b> sẽ hiện
+    "Bạn cần Gói Người Chơi để thực hiện thao tác này."</li>
+  <li>Vẫn làm được: xoá tin, đổi <a href="cai-dat-tin.html">Cài đặt tin</a>, xem Tổng kết, đổi các mục trong Cài đặt.</li>
+  <li>Khách mà chủ Bot tạo tài khoản giùm thường không có gói. Mở app là vào thẳng tab <b class="ui">Bots</b> để gửi tin cho chủ.</li>
+</ul>
+</section>
+
+<h2 id="goi-thuong">Gói thường</h2>
+<section class="box">
+<p>Gói để ghi sổ trong <a href="danh-ba.html">Danh bạ</a>. Có Gói thường còn hạn là dùng đủ:</p>
+<ul>
+  <li>Thêm, sửa, xoá khách và chủ.</li>
+  <li>Nhập tin, sửa tin, chuyển tin lên chủ, tách số.</li>
+  <li><a href="du-chuan.html">Dư chuẩn</a>, <a href="ty-le.html">tỷ lệ</a>, Còn nợ, Tổng kết.</li>
+</ul>
+<p>Gói thường cấp theo ngày (dùng thử) hoặc theo tháng.</p>
+</section>
+
+<h2 id="goi-bot">Gói Bot: 5 Bot, 10 Bot, Vip</h2>
+<section class="box">
+<p>Gói để khách tự gửi tin vào app (<a href="bot.html">Bot</a>) hoặc nhắn trong nhóm Telegram (<a href="telegram.html">Bot Telegram</a>).
+Tạo Bot cần <b>cả</b> Gói thường còn hạn.</p>
+<div class="table-wrap"><table>
+<tr><th>Gói</th><th>Số Bot tối đa</th></tr>
+<tr><td><b>Gói 5 Bot</b></td><td>5</td></tr>
+<tr><td><b>Gói 10 Bot</b></td><td>10</td></tr>
+<tr><td><b>Gói Vip</b></td><td>50</td></tr>
+</table></div>
+<ul>
+  <li>Số Bot tính <b>chung</b> cho Bot trong app và Bot Telegram (Bot auto lẫn Bot lấy tin). Dòng <b class="ui">Bot Tổng</b> không tính.
+    Ví dụ Gói 10 Bot: có 3 Bot Telegram thì còn tạo được 7 Bot nữa, loại nào cũng được.</li>
+  <li>Gói Bot cho phép tạo và sửa Bot, đổi cài đặt Bot, dư chuẩn ở Bot Tổng, đánh dấu phần dư.</li>
+  <li>Đổi sang gói nhỏ hơn khi đang có nhiều Bot hơn mức gói mới: Bot cũ vẫn chạy, chỉ không tạo thêm được.</li>
+</ul>
+</section>
+
+<h2 id="dung-thu">Dùng thử Gói 5 Bot</h2>
+<section class="box">
+<ul>
+  <li>Chưa từng có Gói Bot: lần tạo Bot đầu tiên, app tặng <b>Gói 5 Bot dùng thử 7 ngày</b>.</li>
+  <li>Điều kiện: Gói thường còn hạn ít nhất <b>5 ngày</b>.</li>
+  <li>Mỗi tài khoản dùng thử một lần. Hết 7 ngày muốn dùng tiếp thì gia hạn Gói Bot.</li>
+</ul>
+</section>
+
+<h2 id="het-han">Hết hạn thì sao</h2>
+<div class="table-wrap"><table>
+<tr><th>Gói hết hạn</th><th>Điều xảy ra</th></tr>
+<tr><td>Gói thường</td><td>Vẫn đăng nhập, xem được tin cũ. Không thêm, không sửa được gì trong Danh bạ (như <a href="#khong-goi">Chưa có gói</a>).
+  Cài đặt hiện dòng <b class="ui">Dịch vụ đã hết hạn</b>.</td></tr>
+<tr><td>Gói Bot</td><td>Không tạo thêm Bot, không đổi cài đặt Bot. Khách gửi tin vào Bot sẽ nhận câu
+  "Tài khoản chủ đã hết hạn, không thể gửi tin.". Bot Telegram báo tạm ngưng nhận tin trong nhóm.</td></tr>
+<tr><td>Một trong hai, với Bot lấy tin Telegram</td><td>Chủ bot cần cả hai gói còn hạn mới xem được tin. Tin vẫn được lưu, gia hạn là thấy lại đủ.</td></tr>
+</table></div>
+<div class="tip">Không có gì bị xoá khi hết hạn. Gia hạn xong là dùng tiếp như cũ.</div>
+
+<h2 id="khong-can-goi">Khách, tài khoản xem, hội viên</h2>
+<section class="box">
+<ul>
+  <li><b>Khách gửi tin vào Bot</b>: chỉ cần tài khoản Btass. Gói là của chủ Bot.</li>
+  <li><b>Tài khoản xem</b> của Bot (người phụ việc, kế toán): chỉ xem tin và tiền, không cần gói. Xem
+    <a href="index.html#nguoi-xem">Trường hợp 6</a>.</li>
+  <li><b>Hội viên</b> nhận bản chép tin của Bot lấy tin Telegram: cần ít nhất một gói còn hạn để xem tin.
+    Xem <a href="telegram.html#hoi-vien">Cho người khác nhận bản chép tin</a>.</li>
+</ul>
+</section>
+
+<h2 id="gia-han">Xem hạn, gia hạn</h2>
+<section class="box">
+<ul>
+  <li>Hạn từng gói nằm đầu tab <b class="ui">Cài đặt</b>: dòng <b class="ui">Gói thường</b>, và dòng <b class="ui">Gói 5 Bot</b> /
+    <b class="ui">Gói 10 Bot</b> / <b class="ui">Gói Vip</b> nếu có. Xem <a href="cai-dat.html#tai-khoan">Tài khoản, gói, tên</a>.</li>
+  <li>Mua hoặc gia hạn gói: nhắn Telegram <a href="https://t.me/btasshelp">@btasshelp</a>.</li>
+</ul>
+</section>
+    </article>
+    <nav class="pager" aria-label="Chuyển trang"><a class="pager-prev" href="bat-dau.html" rel="prev"><span class="pager-dir">Trang trước</span><span class="pager-title">Bắt đầu</span></a><a class="pager-next" href="danh-ba.html" rel="next"><span class="pager-dir">Trang tiếp</span><span class="pager-title">Khách &amp; Chủ</span></a></nav>
+    <footer class="site-foot">Btass · Hướng dẫn sử dụng. Cần hỗ trợ: Telegram <a href="https://t.me/btasshelp">@btasshelp</a>.</footer>
+  </main>
+  <aside class="toc" aria-label="Trên trang này">
+    <p class="toc-label">Trên trang này</p>
+    <ul>
+      <li><a href="#so-sanh">So sánh nhanh</a></li>
+      <li><a href="#khong-goi">Chưa có gói</a></li>
+      <li><a href="#goi-thuong">Gói thường</a></li>
+      <li><a href="#goi-bot">Gói Bot: 5 Bot, 10 Bot, Vip</a></li>
+      <li><a href="#dung-thu">Dùng thử Gói 5 Bot</a></li>
+      <li><a href="#het-han">Hết hạn thì sao</a></li>
+      <li><a href="#khong-can-goi">Khách, tài khoản xem, hội viên</a></li>
+      <li><a href="#gia-han">Xem hạn, gia hạn</a></li>
+    </ul>
+  </aside>
+</div>
+</body>
+</html>
