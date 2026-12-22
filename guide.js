@@ -31,6 +31,53 @@
     h.prepend(a);
   });
 
+  /* ---------- Case view: a case card (index) shows only that case ----------
+     Each case is an h2[id] followed by its section; the cards link to #id. The hash drives the view, so the browser
+     Back button returns to the list. Without JS the page stays one long list. */
+  var caseIds = Array.prototype.map.call(doc.querySelectorAll('.cards a.card[href^="#"]'), function (a) {
+    return a.hash.slice(1);
+  });
+  var prose = doc.querySelector(".prose");
+  if (caseIds.length && prose) {
+    var backLink = function () {
+      var a = doc.createElement("a");
+      a.className = "case-back";
+      a.href = "#truong-hop";
+      a.textContent = "← Tất cả trường hợp";
+      return a;
+    };
+    var backTop = backLink();
+    var backBottom = backLink();
+    backBottom.classList.add("case-back-bottom");
+    var wasOn = false;
+    var showCase = function () {
+      var id = decodeURIComponent(location.hash.slice(1));
+      var on = caseIds.indexOf(id) > -1;
+      root.classList.toggle("case-view", on);
+      prose.querySelectorAll(".case-on").forEach(function (el) { el.classList.remove("case-on"); });
+      if (on) {
+        var h = doc.getElementById(id);
+        var box = h.nextElementSibling;
+        h.classList.add("case-on");
+        if (box && box.tagName === "SECTION") box.classList.add("case-on"); else box = h;
+        h.before(backTop);
+        box.after(backBottom);
+        window.scrollTo(0, 0);
+      } else {
+        backTop.remove();
+        backBottom.remove();
+        // Leaving a case: the anchor was hidden when the browser tried to scroll, so scroll here.
+        if (wasOn) {
+          var target = (id && doc.getElementById(id)) || doc.getElementById("truong-hop");
+          if (target) target.scrollIntoView();
+        }
+      }
+      wasOn = on;
+    };
+    window.addEventListener("hashchange", showCase);
+    showCase();
+  }
+
   /* ---------- Scroll-spy for "Trên trang này" ---------- */
   var tocLinks = Array.prototype.slice.call(doc.querySelectorAll(".toc a"));
   if (tocLinks.length && "IntersectionObserver" in window) {

@@ -558,6 +558,28 @@ a.card:hover .tag { color: var(--accent); }
 /* Odd count: let the last cell span the row */
 .cards > .card:last-child:nth-child(odd) { grid-column: 1 / -1; }
 
+/* Case view (index, guide.js): only the chosen case and its "back" links */
+.case-view .prose > :not(.case-on):not(.case-back) { display: none; }
+.case-view .toc { visibility: hidden; }
+.case-view .prose > h2.case-on { margin-top: 8px; }
+.prose a.case-back, .case-back {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin: 0 0 8px;
+  padding: 8px 14px;
+  border: 1px solid var(--line-strong);
+  border-radius: 8px;
+  background: var(--canvas);
+  color: var(--ink);
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: background var(--ease);
+}
+.prose a.case-back:hover, .case-back:hover { background: var(--surface); color: var(--ink); }
+.case-back.case-back-bottom { margin: 24px 0 0; }
+
 /* ---------- Figures (screenshots) ---------- */
 
 figure { margin: 24px 0; }
