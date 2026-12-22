@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bot Telegram – Hướng dẫn Btass</title>
+<link rel="icon" href="favicon.png">
+<meta name="theme-color" content="#ffffff">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="style.css">
+<script src="search-index.js" defer></script>
+<script src="guide.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#content">Bỏ qua, tới nội dung</a>
+<header class="topbar">
+  <button class="icon-btn menu-btn" type="button" aria-label="Mở danh mục" aria-controls="sidebar" aria-expanded="false"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+  <a class="brand" href="index.html"><img src="logo.png" alt="" width="24" height="24"><span class="brand-name">Btass</span><span class="brand-sub">Hướng dẫn</span></a>
+  <button class="icon-btn search-icon" type="button" data-search aria-label="Tìm kiếm"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m20 20-4.2-4.2"/></svg></button>
+</header>
+<div class="layout">
+  <aside class="sidebar" id="sidebar" aria-label="Danh mục hướng dẫn">
+    <button class="search-trigger" type="button" data-search><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m20 20-4.2-4.2"/></svg><span>Tìm kiếm</span><kbd data-kbd>Ctrl K</kbd></button>
+    <nav class="nav">
+      <div class="nav-group"><p class="nav-label">Bắt đầu</p><ul><li><a href="index.html">Bạn là ai?</a></li><li><a href="bat-dau.html">Bắt đầu</a></li></ul></div>
+      <div class="nav-group"><p class="nav-label">Ghi sổ bằng Danh bạ</p><ul><li><a href="danh-ba.html">Khách &amp; Chủ</a></li><li><a href="du-chuan.html">Dư chuẩn</a></li><li><a href="ty-le.html">Tỷ lệ</a></li><li><a href="cai-dat-tin.html">Cài đặt tin</a></li></ul></div>
+      <div class="nav-group"><p class="nav-label">Nhận tin tự động</p><ul><li><a href="bot.html">Bot</a></li><li><a href="telegram.html" class="on" aria-current="page">Bot Telegram</a></li></ul></div>
+      <div class="nav-group"><p class="nav-label">Xem kết quả, cài đặt</p><ul><li><a href="ket-qua.html">Kết quả xổ số</a></li><li><a href="cai-dat.html">Cài đặt</a></li></ul></div>
+    </nav>
+    <p class="sidebar-foot">Cần hỗ trợ? <a href="https://t.me/btasshelp">Telegram @btasshelp</a></p>
+  </aside>
+  <div class="scrim" data-close-drawer></div>
+  <main id="content" class="content">
+    <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="index.html">Hướng dẫn</a><span class="sep" aria-hidden="true">/</span><span>Nhận tin tự động</span><span class="sep" aria-hidden="true">/</span><span aria-current="page">Bot Telegram</span></nav>
+    <article class="prose">
+<h1>Bot Telegram</h1>
+<p class="lead">Khách nhắn số trong nhóm Telegram như mọi ngày. Bot đọc tin, trả lời ngay trong nhóm và ghi vé vào sổ khách của bạn. Khách không cần cài Btass.</p>
+
+<div class="flow"><span>Khách nhắn trong nhóm Telegram</span><i>→</i><span>Bot kiểm cú pháp, giờ</span><i>→</i><span>Trả lời "Đã nhận tin #1"</span><i>→</i><span>Vé vào khách trong Danh bạ</span></div>
+
+<div class="tip">Không thấy tab <b class="ui">Telegram</b> ở dưới cùng? Tab này ẩn sẵn, <a href="#bat-tab">bật trong Cài đặt</a>. Cài đặt không có mục <b class="ui">Tab hiển thị</b> thì bản app của bạn chưa có tính năng này, hãy cập nhật app hoặc hỏi <a href="https://t.me/btasshelp">@btasshelp</a>.</div>
+
+<h2 id="bat-tab">Bật tab Telegram</h2>
+<section class="box">
+<p>Tab Telegram ẩn sẵn. Bật một lần, tab hiện ở thanh dưới cùng, cạnh Danh bạ. Mọi việc trong trang này làm ở tab đó.</p>
+<ol class="steps">
+  <li>Vào tab <b class="ui">Cài đặt</b>, tìm mục <b class="ui">Tab hiển thị</b>.</li>
+  <li>Bật công tắc <b class="ui">Bot Telegram</b> (dòng dưới ghi "Nhận tin khách từ nhóm Telegram"). Bật là lưu ngay.
+    <figure class="shot"><img src="img/telegram/bat-tab.webp" alt="Cài đặt, mục Tab hiển thị, công tắc Bot Telegram" width="360" height="739" loading="lazy"></figure></li>
+  <li>Thanh dưới cùng có thêm tab <b class="ui">Telegram</b>.
+    <figure class="shot"><img src="img/telegram/danh-sach.webp" alt="Tab Telegram với danh sách bot" width="360" height="739" loading="lazy"></figure></li>
+</ol>
+<span class="note">Công tắc <b class="ui">Bot trong app</b> ngay dưới là của tab Bots (<a href="bot.html">trang Bot</a>). Không dùng Bot trong app thì tắt nó để ẩn tab Bots.</span>
+<p><b>Tắt lại:</b> tắt công tắc <b class="ui">Bot Telegram</b>. Chỉ tắt được khi không còn bot Telegram nào:</p>
+<ul>
+  <li>Còn bot của bạn: app báo "Đang có 2 bot Telegram. Xoá bot trước khi tắt." <a href="#go-xoa">Xem cách xoá bot</a></li>
+  <li>Bạn đang nhận bản chép tin từ bot của người khác: app báo "Bạn đang là hội viên của bot. Rời bot trước khi tắt."</li>
+</ul>
+</section>
+
+<h2 id="chon-loai">Chọn loại bot nào?</h2>
+<div class="table-wrap"><table>
+<tr><th>Loại</th><th>Bot làm gì</th><th>Hợp với</th></tr>
+<tr><td><b class="ui">Bot Telegram auto</b></td><td>Tự đọc tin, trả lời khách, ghi vé vào sổ</td><td>Khách nhắn đúng cú pháp, bạn muốn khỏi nhập tay</td></tr>
+<tr><td><b class="ui">Bot Telegram lấy tin</b></td><td>Chỉ gom tin vào app, không trả lời. Bạn xem rồi bấm nhập</td><td>Khách ghi lộn xộn, bạn muốn tự kiểm từng tin</td></tr>
+<tr><td><b class="ui">Bot trong app</b></td><td>Khách gửi tin trong app Btass, không qua Telegram. Nằm ở tab Bots</td><td>Khách chịu cài Btass. <a href="bot.html">Xem trang Bot</a></td></tr>
+</table></div>
+<ul>
+  <li>Một bot gắn với <b>một khách trong Danh bạ</b> và <b>một nhóm Telegram</b>. Mỗi khách chỉ có một Bot auto.</li>
+  <li>Bot Telegram tính chung số lượng với Bot trong app của gói Bot. <a href="bot.html#goi">Xem các gói</a></li>
+</ul>
+
+<h2 id="tao-bot">Tạo bot và nối với nhóm</h2>
+<section class="box">
+<ol class="steps">
+  <li>Tạo khách trong <b class="ui">Danh bạ</b> trước, đặt giá cho khách. <a href="danh-ba.html#tao-khach">Xem cách làm</a></li>
+  <li>Tab <b class="ui">Telegram</b> → <b class="ui">+</b> → <b class="ui">Bot Telegram auto</b>.
+    <figure class="shot"><img src="img/telegram/tao-1.webp" alt="Nút + ở tab Telegram, dòng Bot Telegram auto" width="360" height="739" loading="lazy"></figure></li>
+  <li>Chọn <b class="ui">Khách</b>, xem lại <b class="ui">Tên bot</b>, tắt miền nào không nhận ở <b class="ui">Miền nhận tin</b>. Bấm <b class="ui">Lưu</b>.
+    <figure class="shot"><img src="img/telegram/tao-2.webp" alt="Màn Tạo Bot Telegram: Khách, Tên bot, Miền nhận tin, nút Lưu" width="360" height="739" loading="lazy"></figure></li>
+  <li>App hiện <b>mã liên kết</b> và tên bot. Bấm <b class="ui">Sao chép</b>.
+    <figure class="shot"><img src="img/telegram/ma-lien-ket.webp" alt="Màn Mã liên kết, nút Sao chép" width="360" height="739" loading="lazy"></figure></li>
+  <li>Trong Telegram, tạo nhóm có khách, rồi thêm bot vào nhóm (tìm đúng tên bot app vừa hiện).
+    <span class="note">Phải là nhóm riêng. Bot không chạy trong nhóm công khai.</span>
+    <div class="shots-row"><figure class="shot"><img src="img/telegram/tg-nhom-moi.webp" alt="Telegram: tạo nhóm mới" width="360" height="799" loading="lazy"></figure><figure class="shot"><img src="img/telegram/tg-them-thanh-vien.webp" alt="Telegram: thêm khách và bot vào nhóm" width="360" height="799" loading="lazy"></figure><figure class="shot"><img src="img/telegram/tg-ten-nhom.webp" alt="Telegram: đặt tên nhóm" width="360" height="799" loading="lazy"></figure></div></li>
+  <li>Trong nhóm, gõ <code>/ketnoi</code>, một dấu cách, rồi dán mã. Bot trả lời "Đã kết nối nhóm với khách …" là xong.
+    <span class="note">Gõ <code>/ketnoi</code> trước, gửi mã ở tin kế tiếp cũng được.</span>
+    <figure class="shot"><img src="img/telegram/tg-ket-noi.webp" alt="Telegram: gõ /ketnoi kèm mã, bot trả lời Đã kết nối" width="360" height="799" loading="lazy"></figure></li>
+</ol>
+<span class="note">Quên mã: mở bot trong app → nút <b class="ui">⋮</b> → <b class="ui">Mã liên kết</b>.</span>
+</section>
+
+<h2 id="khach-nhan">Khách nhắn tin thế nào</h2>
+<section class="box">
+<p><i>Phần này gửi cho khách xem được.</i> Cứ nhắn số như bình thường, bot trả lời ngay dưới tin.</p>
+<figure class="shot"><img src="img/telegram/tg-khach-gui.webp" alt="Telegram: khách nhắn số, bot trả lời Đã nhận tin" width="360" height="799" loading="lazy"></figure>
+<div class="table-wrap"><table>
+<tr><th>Khách gõ</th><th>Kết quả</th></tr>
+<tr><td><code>2d 45 67 b10n</code></td><td>Bot nhận theo miền đang mở lúc đó, trả lời số tin, ví dụ "Đã nhận tin #1 (mn)"</td></tr>
+<tr><td><code>/mb 27 72 b10n</code></td><td>Ghi thẳng cho Miền Bắc. <code>/mn</code> là Miền Nam, <code>/mt</code> là Miền Trung</td></tr>
+<tr><td><code>mb 45 b10n</code> (quên dấu /)</td><td>Bot báo sai và nhắc gõ <code>/mb</code> ở đầu tin</td></tr>
+<tr><td><code>/huy 7</code></td><td>Huỷ tin số 7. Chỉ người gửi tin đó huỷ được, trong số phút chủ cho phép</td></tr>
+<tr><td><code># mai anh nghỉ nhé</code></td><td>Tin nói chuyện. Có dấu # ở đầu thì bot bỏ qua</td></tr>
+<tr><td><code>/thongtin</code></td><td>Xem ngày tin, miền đang nhận, giờ ngưng từng đài</td></tr>
+<tr><td><code>/trogiup</code></td><td>Xem lại cách nhắn</td></tr>
+</table></div>
+<ul>
+  <li><b>Không ghi miền</b> thì bot chọn theo giờ: trước 16:30 là Miền Nam, từ 16:30 là Miền Trung, từ 17:30 là Miền Bắc. Sau 18:30 là Miền Nam <b>ngày mai</b>: bot ghi thêm ngày trong câu trả lời, ví dụ "(mn 20/12)", và app ghi "Ngày mai" ở dòng bot. Chủ đổi được các giờ này.</li>
+  <li><b>Sai một chỗ là bot không nhận cả tin</b>, và chỉ ra chỗ sai. Sửa rồi gửi lại tin mới.</li>
+  <li><b>Sửa tin cũ trên Telegram không có tác dụng.</b> Muốn đổi thì <code>/huy</code> tin đó rồi gửi lại.</li>
+  <li>Mỗi tin chỉ một miền. Nhiều miền thì gửi nhiều tin.</li>
+  <li>Ghi "2d", "3d" thì bot trả lời kèm tên đài thật ở dòng <b>Đài</b>, và tiền ở dòng <b>Xác</b>.</li>
+  <li><b>Bot Telegram luôn đọc theo cách ghi mặc định</b>, không theo "Cài đặt tin" của bạn. Khách quen ghi kiểu khác thì bật <a href="cai-dat-tin.html#cach-ghi-rieng">Cách ghi riêng</a> cho khách đó.</li>
+</ul>
+</section>
+
+<h2 id="bot-tra-loi">Bot trả lời vậy là sao?</h2>
+<div class="table-wrap"><table>
+<tr><th>Bot nói</th><th>Nghĩa là</th></tr>
+<tr><td>Đã nhận tin #5 (mn)</td><td>Đã ghi sổ. #5 là số tin, dùng để huỷ</td></tr>
+<tr><td>Đài: TP.HCM, Long An</td><td>"2d" trong tin là hai đài này</td></tr>
+<tr><td>Xác: 360</td><td>Tiền xác của phần được nhận, chưa tính cò</td></tr>
+<tr><td>Đang chờ chủ duyệt tin #5</td><td>Chưa ghi sổ. Chờ chủ bấm nhận</td></tr>
+<tr><td>Chủ đã nhận tin #5, có sửa</td><td>Chủ nhận theo bản sửa ghi ngay bên dưới</td></tr>
+<tr><td>Trả lại do vượt chuẩn: …</td><td>Phần ghi sau câu này <b>không</b> được nhận, khách gửi nơi khác</td></tr>
+<tr><td>Tin #5 vượt chuẩn, trả lại hết</td><td>Không nhận gì trong tin này</td></tr>
+<tr><td>Sai cú pháp: …</td><td>Không nhận. Sửa chỗ trong dấu «…» rồi gửi lại</td></tr>
+<tr><td>Đài … đã ngưng nhận lúc …</td><td>Hết giờ đài đó, <b>cả tin</b> không được nhận</td></tr>
+<tr><td>Đài … đang tạm dừng</td><td>Chủ nghỉ nhận đài đó hôm nay, cả tin không được nhận</td></tr>
+<tr><td>Tin quá lớn, vui lòng chia nhỏ</td><td>Tách thành vài tin rồi gửi lại</td></tr>
+<tr><td>Khách trả chủ … / Chủ trả khách …</td><td>Trong bảng kết quả: ai phải trả tiền cho ai</td></tr>
+<tr><td>Bot tạm ngưng nhận tin</td><td>Gói Bot của chủ đã hết hạn</td></tr>
+</table></div>
+
+<h2 id="xem-tin">Xem tin, huỷ tin, tính tiền</h2>
+<section class="box">
+<ol class="steps">
+  <li>Tab <b class="ui">Telegram</b>: bấm vào bot để xem mọi tin của ngày và miền. Dòng <b class="ui">Tổng xác</b> cộng các vé của riêng bot này.
+    <figure class="shot"><img src="img/telegram/xem-tin.webp" alt="Bot Anh Tư: Tổng xác, nút Mở sổ khách, các tin" width="360" height="739" loading="lazy"></figure></li>
+  <li>Bấm <b class="ui">Mở sổ khách</b> để sang sổ của khách, đúng ngày và miền đang xem.</li>
+  <li>Huỷ một tin: nhấn giữ tin → <b class="ui">Huỷ tin</b> → xác nhận. Vé bị xoá khỏi sổ và nhóm được báo.
+    <span class="note">Chủ huỷ lúc nào cũng được, không bị giới hạn số phút.</span>
+    <div class="shots-row"><figure class="shot"><img src="img/telegram/huy-tin.webp" alt="Nhấn giữ tin, nút Huỷ tin" width="360" height="739" loading="lazy"></figure><figure class="shot"><img src="img/telegram/tg-huy-tin.webp" alt="Telegram: khách gõ /huy, bot báo đã huỷ" width="360" height="799" loading="lazy"></figure></div></li>
+  <li>Tính tiền: vào <b class="ui">Danh bạ</b> → khách đó → <b class="ui">Tổng kết</b>. Vé từ Telegram nằm chung với vé bạn tự nhập. <a href="danh-ba.html#tong-ket">Xem cách làm</a></li>
+  <li>Khi có đủ kết quả xổ số, bot tự gửi bảng kết quả của khách vào nhóm. Không muốn thì tắt <b class="ui">Tự gửi kết quả vào nhóm</b>.</li>
+</ol>
+</section>
+
+<h2 id="cai-dat">Cài đặt giờ, huỷ tin</h2>
+<section class="box">
+<p>Có hai nơi. <b>Chung cho mọi bot:</b> tab <b class="ui">Cài đặt</b> → <b class="ui">Cài đặt bot Telegram</b> (cũng có trong <b class="ui">+</b> ở tab Telegram). <b>Riêng một bot:</b> mở bot → <b class="ui">⋮</b> → <b class="ui">Cài đặt riêng</b>, bỏ dấu <b class="ui">Dùng mặc định</b> ở mục muốn đổi.</p>
+<div class="shots-row"><figure class="shot"><img src="img/telegram/menu.webp" alt="Nút ⋮ của bot, dòng Cài đặt riêng" width="360" height="739" loading="lazy"></figure><figure class="shot"><img src="img/telegram/cai-dat-1.webp" alt="Màn Cài đặt riêng: các công tắc, số phút cho huỷ" width="360" height="739" loading="lazy"></figure></div>
+<div class="table-wrap"><table>
+<tr><th>Mục</th><th>Dùng để</th></tr>
+<tr><td><b class="ui">Ghi tiền xác khi trả lời</b></td><td>Bot ghi dòng "Xác: …" dưới tin đã nhận. Không muốn nhóm thấy tiền thì tắt</td></tr>
+<tr><td><b class="ui">Lịch nhận tin</b></td><td>Mấy giờ chuyển sang Miền Trung, Miền Bắc, mấy giờ tính là tin ngày mai</td></tr>
+<tr><td><b class="ui">Giờ ngưng nhận tin</b></td><td>Giờ ngưng từng đài. Để trống là nhận tới giờ xổ</td></tr>
+<tr><td><b class="ui">Cho huỷ tin</b></td><td>Cho khách tự huỷ trong mấy phút (có sẵn: 5 phút)</td></tr>
+<tr><td><b class="ui">Tự nhận tin</b></td><td>Tắt thì tin mới phải <a href="#duyet-tin">chờ bạn duyệt</a></td></tr>
+<tr><td><b class="ui">Tự gửi kết quả vào nhóm</b></td><td>Gửi bảng kết quả khi xổ xong</td></tr>
+<tr><td><b class="ui">Báo khi tin vượt dư chuẩn</b></td><td>Báo lên điện thoại của bạn, nhóm không thấy</td></tr>
+</table></div>
+<p>Đổi xong nhớ bấm <b class="ui">Lưu</b>.</p>
+</section>
+
+<h2 id="tam-dung-dai">Nghỉ nhận một đài vào vài thứ trong tuần</h2>
+<section class="box">
+<ol class="steps">
+  <li>Vào cài đặt bot, phần <b class="ui">Giờ ngưng nhận tin</b>, chọn miền.</li>
+  <li>Dưới tên đài có các ô thứ, ví dụ <b class="ui">T2</b> <b class="ui">T7</b>. Chạm vào thứ muốn nghỉ để ô đổi màu.
+    <figure class="shot"><img src="img/telegram/nghi-dai.webp" alt="Giờ ngưng nhận tin: chọn miền, chạm ô thứ để nghỉ đài" width="360" height="739" loading="lazy"></figure></li>
+  <li>Bấm <b class="ui">Lưu</b>. Các tuần sau cứ đến thứ đó là bot không nhận đài đó. Chạm lại để mở.</li>
+</ol>
+<div class="warn">Tin có ghi đài đang nghỉ thì bot từ chối <b>cả tin</b>, kể cả các đài khác trong tin.</div>
+</section>
+
+<h2 id="trong-chuan">Chỉ nhận trong dư chuẩn, trả phần dư</h2>
+<section class="box">
+<p>Bot nhận tới mức dư chuẩn của khách, phần vượt trả lại ngay trong nhóm để khách biết mà gửi nơi khác.</p>
+<ol class="steps">
+  <li>Đặt dư chuẩn cho khách trong Danh bạ. <a href="du-chuan.html#cai-dat">Xem cách làm</a></li>
+  <li>Mở bot → <b class="ui">⋮</b> → <b class="ui">Cài đặt riêng</b>, bật <b class="ui">Chỉ nhận trong dư chuẩn</b>, bấm <b class="ui">Lưu</b>.
+    <span class="note">Khách chưa cài dư chuẩn thì app hỏi lại: bấm <b class="ui">Vẫn bật</b> là nhận tối đa 200 mỗi số.</span></li>
+</ol>
+<p>Ví dụ dư chuẩn 200, khách nhắn <code>/mb 88 b300n</code>: bot nhận 200, trả lại 100. Khách nhắn tiếp số 88 thì bot trả lại hết.</p>
+<span class="note">Vé bạn tự nhập cho khách này trong Danh bạ cũng tính vào mức đã nhận.</span>
+</section>
+
+<h2 id="duyet-tin">Duyệt từng tin, sửa trước khi nhận</h2>
+<section class="box">
+<ol class="steps">
+  <li>Trong cài đặt bot, tắt <b class="ui">Tự nhận tin</b>. Từ đó tin khách nằm ở <b class="ui">Chờ duyệt</b>.</li>
+  <li>Mở bot. Mỗi tin chờ có 3 nút: <b class="ui">Nhận</b>, <b class="ui">Không nhận</b>, <b class="ui">Sửa</b>.
+    <span class="note">Bấm <b class="ui">Không nhận</b> thì app hỏi lại, vì không hoàn lại được.</span>
+    <div class="shots-row"><figure class="shot"><img src="img/telegram/duyet-tin.webp" alt="Tin chờ duyệt: nút Không nhận, Sửa, Nhận" width="360" height="739" loading="lazy"></figure><figure class="shot"><img src="img/telegram/tg-cho-duyet.webp" alt="Telegram: bot báo tin đang chờ chủ duyệt" width="360" height="799" loading="lazy"></figure></div></li>
+  <li>Bấm <b class="ui">Sửa</b> để đổi số, đổi tiền ngay trên tin. Dòng dưới ô cho biết tổng xác hoặc lỗi.</li>
+  <li>Bấm <b class="ui">Nhận tin đã sửa</b>. Sổ ghi theo bản sửa, nhóm thấy "Chủ đã nhận tin …, có sửa" kèm nội dung mới.</li>
+</ol>
+<div class="warn">Tin chưa duyệt trước giờ xổ thì tự hết hạn, không được nhận.</div>
+</section>
+
+<h2 id="lay-tin">Bot lấy tin: gom tin rồi tự nhập</h2>
+<section class="box">
+<ol class="steps">
+  <li>Tab <b class="ui">Telegram</b> → <b class="ui">+</b> → <b class="ui">Bot Telegram lấy tin</b>. Nối nhóm bằng <code>/ketnoi</code> như <a href="#tao-bot">ở trên</a>.</li>
+  <li>Mọi tin trong nhóm hiện trong bot, kể cả tin nói chuyện. Bot không trả lời tin nào.
+    <div class="shots-row"><figure class="shot"><img src="img/telegram/lay-tin-1.webp" alt="Bot lấy tin Cô Sáu: mọi tin trong nhóm, nút Chọn" width="360" height="739" loading="lazy"></figure><figure class="shot"><img src="img/telegram/tg-lay-tin.webp" alt="Telegram: nhóm nối với bot lấy tin, bot không trả lời" width="360" height="799" loading="lazy"></figure></div></li>
+  <li><b>Nhập một tin:</b> bấm vào tin, app mở màn nhập với nội dung có sẵn. Sửa nếu cần, rồi xác nhận.
+    <span class="note">Tin không đúng miền đang hiện thì bấm <b class="ui">Miền Nam</b>, <b class="ui">Miền Trung</b> hoặc <b class="ui">Miền Bắc</b> ở trên ô nhập.</span></li>
+  <li><b>Nhập nhiều tin:</b> bấm <b class="ui">Chọn</b> ở trên, rồi <b class="ui">Chọn tất cả</b> hoặc chạm từng tin, bấm <b class="ui">Nhập</b> ở dưới.
+    <figure class="shot"><img src="img/telegram/lay-tin-2.webp" alt="Chế độ chọn: Chọn tất cả, Bỏ qua, Nhập" width="360" height="739" loading="lazy"></figure></li>
+  <li>Màn nhập cho sửa từng tin. Chạm tên miền để đổi miền, bấm <b class="ui">✕</b> để bỏ tin không phải tin cược. Viền đỏ là tin còn lỗi: bấm <b class="ui">Còn … tin lỗi</b> để nhảy tới từng tin.</li>
+  <li>Bấm <b class="ui">Nhập … tin</b>. Tin đã vào sổ có nhãn <b class="ui">Đã nhập</b>.</li>
+  <li><b>Tin nói chuyện:</b> chọn rồi bấm <b class="ui">Bỏ qua</b> để khỏi đếm là "chưa nhập". Bấm <b class="ui">Lấy lại</b> nếu bỏ nhầm.</li>
+</ol>
+<span class="note">Mỗi lượt chọn được tối đa 50 tin. Khách sửa tin sau khi bạn đã nhập thì tin có nhãn "Khách đã sửa sau khi nhập".</span>
+<div class="warn">Hai người cùng nhập một tin trên hai máy đúng một lúc có thể ra hai vé giống nhau. Nên để một người nhập.</div>
+</section>
+
+<h2 id="hoi-vien">Cho người khác nhận bản chép tin</h2>
+<section class="box">
+<p>Ví dụ người hùn vốn hoặc kế toán muốn có cùng các vé đó trong sổ của họ. Tối đa 3 người mỗi bot, chỉ với Bot auto.</p>
+<ol class="steps">
+  <li>Bạn: mở bot → <b class="ui">⋮</b> → <b class="ui">Mã nhận tin</b> → <b class="ui">Sao chép</b>, gửi mã cho họ.
+    <figure class="shot"><img src="img/telegram/ma-nhan-tin.webp" alt="Màn Mã nhận tin, nút Sao chép" width="360" height="739" loading="lazy"></figure></li>
+  <li>Họ: bật tab Telegram (<b class="ui">Cài đặt</b> → <b class="ui">Tab hiển thị</b>), bấm <b class="ui">+</b>, chọn <b class="ui">Tham gia bot (hội viên)</b> rồi nhập mã, chọn <b class="ui">Liên hệ nhận vé</b> trong Danh bạ của họ, bấm <b class="ui">Tham gia</b>.
+    <figure class="shot"><img src="img/telegram/tham-gia.webp" alt="Nút + ở tab Telegram, dòng Tham gia bot (hội viên)" width="360" height="739" loading="lazy"></figure></li>
+  <li>Vé bot nhận trong ngày, kể cả các tin trước lúc tham gia, cũng vào sổ của họ. Họ chỉ xem, không duyệt, không huỷ được tin.</li>
+</ol>
+<span class="note">Xem hoặc gỡ người: <b class="ui">⋮</b> → <b class="ui">Hội viên</b>. Không muốn mã hiện trong nhóm khi ai đó gõ /thongtin: tắt <b class="ui">Hiện mã nhận tin trong /thongtin</b>.</span>
+</section>
+
+<h2 id="go-xoa">Gỡ nhóm, xoá bot</h2>
+<ul>
+  <li><b>Đổi sang nhóm khác:</b> mở bot → <b class="ui">⋮</b> → <b class="ui">Gỡ kết nối</b>, rồi nối nhóm mới bằng mã liên kết mới. Trong nhóm cũng gỡ được bằng <code>/huy_ketnoi</code>.</li>
+  <li><b>Xoá bot:</b> <b class="ui">⋮</b> → <b class="ui">Xoá bot</b>. Vé đã nhận vẫn còn trong sổ khách.
+    <div class="shots-row"><figure class="shot"><img src="img/telegram/xoa-bot.webp" alt="Nút ⋮ của bot, dòng Xoá bot" width="360" height="739" loading="lazy"></figure><figure class="shot"><img src="img/telegram/tg-go-ket-noi.webp" alt="Telegram: gõ /huy_ketnoi để gỡ nhóm" width="360" height="799" loading="lazy"></figure></div></li>
+  <li><b>Không dùng Telegram nữa:</b> xoá hết bot, rồi <a href="#bat-tab">tắt tab Telegram</a> trong Cài đặt.</li>
+</ul>
+
+<h2 id="bot-im">Bot không trả lời?</h2>
+<ul>
+  <li>Tin có dấu <b>#</b> ở đầu: bot cố ý bỏ qua.</li>
+  <li>Nhóm đang nối với Bot lấy tin: loại này không trả lời.</li>
+  <li>Nhóm chưa nối: gõ <code>/ketnoi</code> kèm mã. App ghi "Chưa nối nhóm" hoặc "Đã gỡ kết nối" ở dòng bot.</li>
+  <li>Bot bị xoá khỏi nhóm: thêm lại rồi nối lại bằng mã mới.</li>
+  <li>Vẫn không được: hỏi <a href="https://t.me/btasshelp">@btasshelp</a>.</li>
+</ul>
+    </article>
+    <nav class="pager" aria-label="Chuyển trang"><a class="pager-prev" href="bot.html" rel="prev"><span class="pager-dir">Trang trước</span><span class="pager-title">Bot</span></a><a class="pager-next" href="ket-qua.html" rel="next"><span class="pager-dir">Trang tiếp</span><span class="pager-title">Kết quả xổ số</span></a></nav>
+    <footer class="site-foot">Btass · Hướng dẫn sử dụng. Cần hỗ trợ: Telegram <a href="https://t.me/btasshelp">@btasshelp</a>.</footer>
+  </main>
+  <aside class="toc" aria-label="Trên trang này">
+    <p class="toc-label">Trên trang này</p>
+    <ul>
+      <li><a href="#bat-tab">Bật tab Telegram</a></li>
+      <li><a href="#chon-loai">Chọn loại bot nào?</a></li>
+      <li><a href="#tao-bot">Tạo bot và nối với nhóm</a></li>
+      <li><a href="#khach-nhan">Khách nhắn tin thế nào</a></li>
+      <li><a href="#bot-tra-loi">Bot trả lời vậy là sao?</a></li>
+      <li><a href="#xem-tin">Xem tin, huỷ tin, tính tiền</a></li>
+      <li><a href="#cai-dat">Cài đặt giờ, huỷ tin</a></li>
+      <li><a href="#tam-dung-dai">Nghỉ nhận một đài vào vài thứ trong tuần</a></li>
+      <li><a href="#trong-chuan">Chỉ nhận trong dư chuẩn, trả phần dư</a></li>
+      <li><a href="#duyet-tin">Duyệt từng tin, sửa trước khi nhận</a></li>
+      <li><a href="#lay-tin">Bot lấy tin: gom tin rồi tự nhập</a></li>
+      <li><a href="#hoi-vien">Cho người khác nhận bản chép tin</a></li>
+      <li><a href="#go-xoa">Gỡ nhóm, xoá bot</a></li>
+      <li><a href="#bot-im">Bot không trả lời?</a></li>
+    </ul>
+  </aside>
+</div>
+</body>
+</html>

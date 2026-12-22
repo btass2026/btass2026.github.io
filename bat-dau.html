@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bắt đầu – Hướng dẫn Btass</title>
+<link rel="icon" href="favicon.png">
+<meta name="theme-color" content="#ffffff">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="style.css">
+<script src="search-index.js" defer></script>
+<script src="guide.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#content">Bỏ qua, tới nội dung</a>
+<header class="topbar">
+  <button class="icon-btn menu-btn" type="button" aria-label="Mở danh mục" aria-controls="sidebar" aria-expanded="false"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+  <a class="brand" href="index.html"><img src="logo.png" alt="" width="24" height="24"><span class="brand-name">Btass</span><span class="brand-sub">Hướng dẫn</span></a>
+  <button class="icon-btn search-icon" type="button" data-search aria-label="Tìm kiếm"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m20 20-4.2-4.2"/></svg></button>
+</header>
+<div class="layout">
+  <aside class="sidebar" id="sidebar" aria-label="Danh mục hướng dẫn">
+    <button class="search-trigger" type="button" data-search><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m20 20-4.2-4.2"/></svg><span>Tìm kiếm</span><kbd data-kbd>Ctrl K</kbd></button>
+    <nav class="nav">
+      <div class="nav-group"><p class="nav-label">Bắt đầu</p><ul><li><a href="index.html">Bạn là ai?</a></li><li><a href="bat-dau.html" class="on" aria-current="page">Bắt đầu</a></li></ul></div>
+      <div class="nav-group"><p class="nav-label">Ghi sổ bằng Danh bạ</p><ul><li><a href="danh-ba.html">Khách &amp; Chủ</a></li><li><a href="du-chuan.html">Dư chuẩn</a></li><li><a href="ty-le.html">Tỷ lệ</a></li><li><a href="cai-dat-tin.html">Cài đặt tin</a></li></ul></div>
+      <div class="nav-group"><p class="nav-label">Nhận tin tự động</p><ul><li><a href="bot.html">Bot</a></li><li><a href="telegram.html">Bot Telegram</a></li></ul></div>
+      <div class="nav-group"><p class="nav-label">Xem kết quả, cài đặt</p><ul><li><a href="ket-qua.html">Kết quả xổ số</a></li><li><a href="cai-dat.html">Cài đặt</a></li></ul></div>
+    </nav>
+    <p class="sidebar-foot">Cần hỗ trợ? <a href="https://t.me/btasshelp">Telegram @btasshelp</a></p>
+  </aside>
+  <div class="scrim" data-close-drawer></div>
+  <main id="content" class="content">
+    <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="index.html">Hướng dẫn</a><span class="sep" aria-hidden="true">/</span><span>Bắt đầu</span><span class="sep" aria-hidden="true">/</span><span aria-current="page">Bắt đầu</span></nav>
+    <article class="prose">
+<h1>Bắt đầu</h1>
+<p class="lead">Những điều cần biết trước khi dùng Btass.</p>
+
+<h2 id="dang-nhap">Đăng nhập</h2>
+<section class="box">
+<ol class="steps">
+  <li>Cài app Btass trên điện thoại Android hoặc iPhone.</li>
+  <li>Gõ tên tài khoản (1), mật khẩu (2) được cấp, bấm <b class="ui">Đăng nhập</b> (3).
+    <span class="note">Chưa có tài khoản: liên hệ Telegram <a href="https://t.me/btasshelp">@btasshelp</a>.</span>
+    <figure class="shot"><img src="img/bat-dau/dang-nhap.webp" alt="Màn hình đăng nhập: ô Tài khoản, ô Mật khẩu, nút Đăng nhập" width="360" height="739" loading="lazy"></figure></li>
+  <li>Điện thoại phải để <b>giờ Việt Nam</b> (GMT+7). Để giờ khác, app sẽ báo "Múi giờ không phù hợp" và không cho dùng.</li>
+</ol>
+<div class="tip">Dữ liệu (khách, tin, cài đặt) lưu theo tài khoản. Đăng nhập máy khác vẫn thấy đủ. Không có mạng thì
+chỉ xem được, không lưu, sửa được.</div>
+</section>
+
+<h2 id="cac-tab">Các tab dưới cùng</h2>
+<figure class="shot"><img src="img/bat-dau/cac-tab.webp" alt="Thanh tab dưới cùng: Danh bạ, Bots, Xổ số, Cài đặt" width="360" height="739" loading="lazy"><figcaption>Tab Telegram chỉ hiện khi bạn bật nó trong Cài đặt.</figcaption></figure>
+<div class="table-wrap"><table>
+<tr><th>Tab</th><th>Dùng để</th></tr>
+<tr><td><b class="ui">Danh bạ</b></td><td>Danh sách khách và chủ. Bấm vào một người để nhập tin, xem trúng trượt, tổng kết.</td></tr>
+<tr><td><b class="ui">Telegram</b></td><td>Bot đọc tin khách nhắn trong nhóm Telegram (<a href="telegram.html">trang Bot Telegram</a>). Tab này ẩn sẵn, bật trong <b class="ui">Cài đặt</b> → <b class="ui">Tab hiển thị</b>.</td></tr>
+<tr><td><b class="ui">Bots</b></td><td>Bot nhận tin tự động: khách gửi tin trong app Btass (<a href="bot.html">trang Bot</a>).</td></tr>
+<tr><td><b class="ui">Xổ số</b></td><td>Kết quả xổ số 3 miền. Bấm lịch để xem ngày khác.</td></tr>
+<tr><td><b class="ui">Cài đặt</b></td><td>Tài khoản, gói, Cài đặt chung, Tab hiển thị, Tổng kết từng ngày / nhiều ngày, Xem tỷ lệ, Đăng xuất.</td></tr>
+</table></div>
+
+<h2 id="hai-cach">Các cách dùng app</h2>
+<div class="cards">
+  <div class="card"><span class="who">Cách 1 · Tự ghi sổ (Danh bạ)</span>
+    <span class="what">Khách nhắn Zalo, tin nhắn. Bạn dán tin vào app. Khách và chủ trong Danh bạ chỉ là tên ghi sổ, họ không cần
+    cài app. <a href="danh-ba.html">Xem trang Khách &amp; Chủ</a></span></div>
+  <div class="card"><span class="who">Cách 2 · Khách tự gửi (Bot)</span>
+    <span class="what">Khách có tài khoản Btass, tự gửi tin vào Bot của bạn. Bot tự nhận, tự trả lời. Khách và chủ ở đây là
+    người dùng Btass thật. <a href="bot.html">Xem trang Bot</a></span></div>
+  <div class="card"><span class="who">Cách 3 · Khách nhắn Telegram (Bot Telegram)</span>
+    <span class="what">Trước tiên bật tab Telegram: <b class="ui">Cài đặt</b> → <b class="ui">Tab hiển thị</b> → <b class="ui">Bot Telegram</b>.
+    Khách nhắn trong nhóm Telegram, không cài Btass. Vé vào thẳng khách trong Danh bạ của bạn.
+    <a href="telegram.html">Xem trang Bot Telegram</a></span></div>
+</div>
+<p>Dùng một hay nhiều cách đều được. Tin của <b>Bot trong app</b> tính tiền riêng, không nằm trong Danh bạ. Tin của <b>Bot Telegram</b> nằm chung với tin bạn tự ghi trong Danh bạ.</p>
+
+<h2 id="mien-ngay">Chọn miền và ngày</h2>
+<ol class="steps-shots">
+  <li><p>Ở màn hình của một khách có dòng như <b class="ui">Miền Nam, 12/21/2026</b>. Bấm vào dòng đó.</p>
+    <figure class="shot"><img src="img/bat-dau/mien-ngay-1.webp" alt="Màn hình khách, dòng Miền Nam và ngày ở trên cùng" width="360" height="739" loading="lazy"></figure></li>
+  <li><p>Chọn <b class="ui">Nam</b>, <b class="ui">Trung</b> hoặc <b class="ui">Bắc</b>. Muốn xem ngày khác thì bấm vào ngày trong lịch.</p>
+    <figure class="shot"><img src="img/bat-dau/mien-ngay-2.webp" alt="Bảng chọn miền và lịch tháng" width="360" height="739" loading="lazy"></figure></li>
+</ol>
+<p>Đồng hồ đỏ nghĩa là bạn đang xem một ngày không phải hôm nay. Lịch ở tab Danh bạ, Telegram, Bots, Xổ số cũng đổi
+miền và ngày đang xem.</p>
+
+<h2 id="cu-phap">Cách ghi tin</h2>
+<p>Mỗi tin ghi theo thứ tự: <b>đài</b>, <b>số</b>, <b>kiểu chơi</b>, <b>tiền</b>. Ví dụ:</p>
+<div class="table-wrap"><table>
+<tr><th>Tin</th><th>Nghĩa</th></tr>
+<tr><td><code>tn 12 34 b 10n</code></td><td>Đài Tây Ninh, số 12 và 34, bao lô, mỗi số 10 nghìn</td></tr>
+<tr><td><code>2d 12 34 da 5n</code></td><td>2 đài đầu của ngày (Miền Nam, Miền Trung), đá xiên cặp 12-34, 5 nghìn</td></tr>
+<tr><td><code>mb 123 xc 20n</code></td><td>Miền Bắc, 123 xỉu chủ, 20 nghìn</td></tr>
+</table></div>
+<ol class="steps-shots">
+  <li><p>Gõ tin vào ô lớn. Tin đúng thì dưới ô hiện chữ xanh "Tin hợp lệ". Không nhớ cách ghi thì bấm nút <b class="ui">?</b>.</p>
+    <figure class="shot"><img src="img/bat-dau/cu-phap-1.webp" alt="Màn nhập tin với tin dc 12 34 b10n và nút dấu hỏi" width="360" height="739" loading="lazy"></figure></li>
+  <li><p>Chọn <b class="ui">Bảng cú pháp</b> (mọi kiểu chơi) hoặc <b class="ui">Dự đoán mẫu</b> (tin mẫu để chép).</p>
+    <figure class="shot"><img src="img/bat-dau/cu-phap-2.webp" alt="Trang Trợ giúp: Bảng cú pháp, Dự đoán mẫu" width="360" height="739" loading="lazy"></figure></li>
+</ol>
+<p>Bảng đầy đủ nằm trong app: màn nhập tin → nút <b class="ui">?</b> → <b class="ui">Bảng cú pháp</b> và <b class="ui">Dự đoán mẫu</b>.
+Khách ghi kiểu riêng (<code>10k</code>, <code>x</code> là bao…) thì bật <a href="cai-dat-tin.html#cach-ghi-rieng">Cách ghi riêng</a> cho khách đó.</p>
+
+<h2 id="tien">Đơn vị tiền</h2>
+<p><code>n</code> là nghìn đồng: <code>10n</code> = 10.000đ. Các con số trong bảng tổng kết cũng tính bằng nghìn.</p>
+
+<h2 id="luu-du-lieu">Số ngày lưu dữ liệu</h2>
+<ol class="steps-shots">
+  <li><p>Tab <b class="ui">Cài đặt</b> → <b class="ui">Cài đặt chung</b>.</p>
+    <figure class="shot"><img src="img/bat-dau/cai-dat-chung-1.webp" alt="Tab Cài đặt, dòng Cài đặt chung" width="360" height="739" loading="lazy"></figure></li>
+  <li><p>Bấm <b class="ui">Số ngày lưu dữ liệu</b>, chọn từ 1 tới 15 ngày (mặc định 15). Tin cũ hơn số ngày này tự bị xoá.</p>
+    <figure class="shot"><img src="img/bat-dau/luu-du-lieu.webp" alt="Cài đặt chung, dòng Số ngày lưu dữ liệu: 15" width="360" height="739" loading="lazy"></figure></li>
+</ol>
+    </article>
+    <nav class="pager" aria-label="Chuyển trang"><a class="pager-prev" href="index.html" rel="prev"><span class="pager-dir">Trang trước</span><span class="pager-title">Bạn là ai?</span></a><a class="pager-next" href="danh-ba.html" rel="next"><span class="pager-dir">Trang tiếp</span><span class="pager-title">Khách &amp; Chủ</span></a></nav>
+    <footer class="site-foot">Btass · Hướng dẫn sử dụng. Cần hỗ trợ: Telegram <a href="https://t.me/btasshelp">@btasshelp</a>.</footer>
+  </main>
+  <aside class="toc" aria-label="Trên trang này">
+    <p class="toc-label">Trên trang này</p>
+    <ul>
+      <li><a href="#dang-nhap">Đăng nhập</a></li>
+      <li><a href="#cac-tab">Các tab dưới cùng</a></li>
+      <li><a href="#hai-cach">Các cách dùng app</a></li>
+      <li><a href="#mien-ngay">Chọn miền và ngày</a></li>
+      <li><a href="#cu-phap">Cách ghi tin</a></li>
+      <li><a href="#tien">Đơn vị tiền</a></li>
+      <li><a href="#luu-du-lieu">Số ngày lưu dữ liệu</a></li>
+    </ul>
+  </aside>
+</div>
+</body>
+</html>

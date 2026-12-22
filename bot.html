@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bot nhận tin tự động – Hướng dẫn Btass</title>
+<link rel="icon" href="favicon.png">
+<meta name="theme-color" content="#ffffff">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="style.css">
+<script src="search-index.js" defer></script>
+<script src="guide.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#content">Bỏ qua, tới nội dung</a>
+<header class="topbar">
+  <button class="icon-btn menu-btn" type="button" aria-label="Mở danh mục" aria-controls="sidebar" aria-expanded="false"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+  <a class="brand" href="index.html"><img src="logo.png" alt="" width="24" height="24"><span class="brand-name">Btass</span><span class="brand-sub">Hướng dẫn</span></a>
+  <button class="icon-btn search-icon" type="button" data-search aria-label="Tìm kiếm"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m20 20-4.2-4.2"/></svg></button>
+</header>
+<div class="layout">
+  <aside class="sidebar" id="sidebar" aria-label="Danh mục hướng dẫn">
+    <button class="search-trigger" type="button" data-search><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m20 20-4.2-4.2"/></svg><span>Tìm kiếm</span><kbd data-kbd>Ctrl K</kbd></button>
+    <nav class="nav">
+      <div class="nav-group"><p class="nav-label">Bắt đầu</p><ul><li><a href="index.html">Bạn là ai?</a></li><li><a href="bat-dau.html">Bắt đầu</a></li></ul></div>
+      <div class="nav-group"><p class="nav-label">Ghi sổ bằng Danh bạ</p><ul><li><a href="danh-ba.html">Khách &amp; Chủ</a></li><li><a href="du-chuan.html">Dư chuẩn</a></li><li><a href="ty-le.html">Tỷ lệ</a></li><li><a href="cai-dat-tin.html">Cài đặt tin</a></li></ul></div>
+      <div class="nav-group"><p class="nav-label">Nhận tin tự động</p><ul><li><a href="bot.html" class="on" aria-current="page">Bot</a></li><li><a href="telegram.html">Bot Telegram</a></li></ul></div>
+      <div class="nav-group"><p class="nav-label">Xem kết quả, cài đặt</p><ul><li><a href="ket-qua.html">Kết quả xổ số</a></li><li><a href="cai-dat.html">Cài đặt</a></li></ul></div>
+    </nav>
+    <p class="sidebar-foot">Cần hỗ trợ? <a href="https://t.me/btasshelp">Telegram @btasshelp</a></p>
+  </aside>
+  <div class="scrim" data-close-drawer></div>
+  <main id="content" class="content">
+    <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="index.html">Hướng dẫn</a><span class="sep" aria-hidden="true">/</span><span>Nhận tin tự động</span><span class="sep" aria-hidden="true">/</span><span aria-current="page">Bot</span></nav>
+    <article class="prose">
+<h1>Bot nhận tin tự động</h1>
+<p class="lead">Khách tự gửi tin vào app, bạn khỏi chép tay. Bot tự kiểm giờ, kiểm dư chuẩn, trả lời khách ngay.</p>
+
+<p>Trang này nói về Bot <b>trong app Btass</b>. Khách nhắn trong nhóm Telegram thì dùng tab Telegram riêng, xem <a href="telegram.html">Bot Telegram</a>.</p>
+
+<div class="flow"><span>Khách gửi tin</span><i>→</i><span>Bot kiểm giờ, dư chuẩn</span><i>→</i><span>Trả lời "Đã nhận"</span><i>→</i><span>Hai bên cùng thấy trúng trượt</span></div>
+
+<h2 id="bot-la-gi">Bot là gì?</h2>
+<section class="box">
+<p>Một Bot là <b>một đường dây giữa 2 tài khoản Btass</b>: người tạo Bot là <b>chủ</b> (nhận tin), tài khoản ghi ở ô
+"Tài khoản khách" là <b>khách</b> (gửi tin). Bạn chỉ cần tạo Bot, không phải tạo "khách", "chủ" hay "phòng" ở đâu khác.</p>
+<p>Tab <b class="ui">Bots</b> có hai mục:</p>
+<div class="table-wrap"><table>
+<tr><th>Mục</th><th>Là</th><th>Bạn làm gì ở đây</th></tr>
+<tr><td><b class="ui">Khách</b></td><td>Bot <b>bạn tạo</b> cho khách của bạn</td><td>Nhận tin, cài đặt, xem tổng kết</td></tr>
+<tr><td><b class="ui">Chủ</b></td><td>Bot <b>người khác tạo</b> cho bạn</td><td>Gửi tin cho họ, xem trúng trượt. Bạn không tự tạo được mục này</td></tr>
+</table></div>
+<p>Dòng <b class="ui">Bot Tổng</b> trên cùng tự có sau khi tạo Bot đầu tiên: nơi đặt dư chuẩn chung và xem tin của mọi khách.</p>
+<div class="warn">Khách, chủ trong tab Bots là <b>tài khoản Btass thật</b>. Khách, chủ trong Danh bạ chỉ là tên ghi sổ. Hai nơi
+không liên quan nhau, tiền tính riêng.</div>
+</section>
+
+<h2 id="goi">Gói Bot</h2>
+<ul>
+  <li>Bot cần gói riêng: <b>Gói 5 Bot</b>, <b>Gói 10 Bot</b> hoặc <b>Gói Vip</b> (tối đa 50 Bot). Xem hạn ở tab <b class="ui">Cài đặt</b>.</li>
+  <li>Số Bot của gói tính <b>chung</b> cho Bot trong app và Bot Telegram. Ví dụ Gói 10 Bot: đã có 3 Bot Telegram thì còn tạo được 7 Bot nữa, Bot trong app hay Bot Telegram đều được.</li>
+  <li>Tạo Bot đầu tiên được <b>dùng thử Gói 5 Bot 7 ngày</b> (cần gói thường còn đủ hạn).</li>
+  <li>Gia hạn: Telegram <a href="https://t.me/btasshelp">@btasshelp</a>.</li>
+  <li>Chủ hết hạn gói Bot thì khách không gửi tin được.</li>
+</ul>
+
+<h2 id="tao-bot-moi">Tạo Bot cho khách chưa có tài khoản</h2>
+<section class="box">
+<ol class="steps">
+  <li>Vào tab <b class="ui">Bots</b>, bấm <b class="ui">+</b> ở góc trên bên phải. App mở ngay màn tạo Bot.
+    <span class="note">Chưa có Bot nào thì bấm <b class="ui">Tạo ngay</b> giữa màn hình. Ở Danh bạ cũng có <b class="ui">+</b> → <b class="ui">Tạo Bot</b>.</span>
+    <figure class="shot"><img src="img/bot/trong.webp" alt="Tab Bots chưa có Bot: nút + và nút Tạo ngay" width="360" height="739" loading="lazy"></figure></li>
+  <li>Ô <b class="ui">Tên Bot</b>: gõ tên dễ nhớ, ví dụ tên khách (ít nhất 5 chữ).</li>
+  <li>Ở dòng <b class="ui">Tài khoản khách</b>, chọn ô <b class="ui">Tự tạo</b>.</li>
+  <li>Gõ tên tài khoản cho khách (chữ thường không dấu, số, ít nhất 5 chữ) và mật khẩu (ít nhất 8 chữ).
+    <span class="note">Ví dụ: tên "anhbay01", mật khẩu "anhbay2026".</span>
+    <figure class="shot"><img src="img/bot/tu-tao.webp" alt="Màn Tạo Bot: Tên Bot, ô Tự tạo, tên tài khoản và mật khẩu cho khách" width="360" height="739" loading="lazy"></figure></li>
+  <li>Sửa giá ở thẻ <b class="ui">Tỷ lệ</b> (trên cùng) nếu cần. <a href="ty-le.html">Xem trang Tỷ lệ</a>
+    <figure class="shot"><img src="img/bot/ty-le.webp" alt="Thẻ Tỷ lệ của màn Tạo Bot" width="360" height="739" loading="lazy"></figure></li>
+  <li>Bấm <b class="ui">Lưu</b>. App hiện bảng "Tài khoản đã tạo": bấm <b class="ui">Sao chép gửi khách</b> rồi dán vào Zalo cho khách.</li>
+  <li>Khách cài Btass, đăng nhập là vào thẳng tab Bots. Bot nằm ở mục <b class="ui">Chủ</b>.</li>
+</ol>
+</section>
+
+<h2 id="tao-bot-co-tk">Tạo Bot cho khách đã có tài khoản</h2>
+<section class="box">
+<ol class="steps">
+  <li>Hỏi khách tên tài khoản Btass của họ (tên dùng để đăng nhập).</li>
+  <li>Tab <b class="ui">Bots</b> → <b class="ui">+</b>. Gõ <b class="ui">Tên Bot</b>.</li>
+  <li>Ô <b class="ui">Tài khoản khách</b>: gõ đúng tên tài khoản của khách, không chọn "Tự tạo".
+    <span class="note">Gõ sai tên, app báo "Tài khoản … không tồn tại".</span>
+    <figure class="shot"><img src="img/bot/co-tk.webp" alt="Màn Tạo Bot: Tên Bot, ô Tài khoản khách đã gõ tên, nút Lưu" width="360" height="739" loading="lazy"></figure></li>
+  <li>Sửa giá nếu cần, bấm <b class="ui">Lưu</b>. Khách thấy Bot mới ở mục <b class="ui">Chủ</b> và gửi tin được ngay.
+    <div class="shots-row"><figure class="shot"><img src="img/bot/danh-sach.webp" alt="Tab Bots của chủ: Bot Chú Năm ở mục Khách" width="360" height="739" loading="lazy"></figure><figure class="shot"><img src="img/bot/khach-chu.webp" alt="Tab Bots của khách: Bot ở mục Chủ" width="360" height="739" loading="lazy"></figure></div></li>
+</ol>
+</section>
+
+<h2 id="khach-gui">Khách gửi tin, huỷ tin</h2>
+<section class="box">
+<p><i>Phần này dành cho khách.</i></p>
+<ol class="steps">
+  <li>Mở tab <b class="ui">Bots</b>, trong mục <b class="ui">Chủ</b> bấm vào Bot của chủ mình.
+    <figure class="shot"><img src="img/bot/khach-chu.webp" alt="Tab Bots của khách, Bot của chủ ở mục Chủ" width="360" height="739" loading="lazy"></figure></li>
+  <li>Gõ hoặc dán tin vào ô dưới cùng, ghi như nhập tin bình thường.
+    <span class="note">Chữ đỏ là viết sai, sửa xong mới gửi được. Chỉ gửi được tin của hôm nay.</span>
+    <figure class="shot"><img src="img/bot/khach-gui.webp" alt="Khách gõ tin vào ô dưới cùng, nút gửi" width="360" height="739" loading="lazy"></figure></li>
+  <li>Bấm nút gửi, rồi bấm <b class="ui">Gửi</b> để xác nhận.
+    <figure class="shot"><img src="img/bot/khach-gui-xac-nhan.webp" alt="Hộp Gửi tin, nút Gửi" width="360" height="739" loading="lazy"></figure></li>
+  <li>Bot trả lời ngay: "Đã nhận" (kèm tiền), "Phần không nhận do vượt hạn mức", hoặc "Không nhận do hết giờ".
+    <figure class="shot"><img src="img/bot/khach-da-nhan.webp" alt="Bot trả lời Đã nhận kèm tiền" width="360" height="739" loading="lazy"></figure></li>
+  <li>Huỷ tin: nhấn giữ tin của mình → <b class="ui">Huỷ tin</b> → xác nhận.
+    <span class="note">Chỉ huỷ được trong số phút chủ cho phép và trước giờ xổ.</span>
+    <figure class="shot"><img src="img/bot/khach-huy.webp" alt="Nhấn giữ tin, nút Huỷ tin" width="360" height="739" loading="lazy"></figure></li>
+  <li>Có kết quả xổ số thì xem tab <b class="ui">Tin đã nhận</b> để biết trúng trượt.
+    <figure class="shot"><img src="img/bot/khach-tin-da-nhan.webp" alt="Tab Tin đã nhận của khách" width="360" height="739" loading="lazy"></figure></li>
+</ol>
+</section>
+
+<h2 id="gio-ngung">Giờ ngưng nhận tin, thời gian cho huỷ</h2>
+<section class="box">
+<ol class="steps">
+  <li>Tab <b class="ui">Bots</b>, mục <b class="ui">Khách</b>: bấm bánh răng ở dòng Bot → <b class="ui">Cài đặt</b>.
+    <figure class="shot"><img src="img/bot/menu-bot.webp" alt="Bánh răng ở dòng Bot: Cài đặt, Xoá" width="360" height="739" loading="lazy"></figure></li>
+  <li>Bấm thẻ <b class="ui">Thời gian</b> ở trên, chọn miền.</li>
+  <li><b class="ui">Thời gian ngưng nhận tin</b>: gõ giờ cho từng đài, ví dụ 16:10.
+    <span class="note">Để trống thì app tự ngưng nhận đúng giờ xổ của đài.</span></li>
+  <li><b class="ui">Được huỷ tin trong (phút)</b>: số phút khách được tự huỷ tin, ví dụ 5.</li>
+  <li>Bấm <b class="ui">Lưu</b>. Tin gửi sau giờ ngưng bị trả lời "Không nhận do hết giờ".
+    <figure class="shot"><img src="img/bot/thoi-gian.webp" alt="Thẻ Thời gian: số phút cho huỷ, giờ ngưng nhận tin từng đài" width="360" height="739" loading="lazy"></figure></li>
+</ol>
+</section>
+
+<h2 id="du-chuan-bot">Dư chuẩn của Bot</h2>
+<section class="box">
+<ol class="steps">
+  <li><b>Mức chung cho mọi Bot:</b> bấm bánh răng ở dòng <b class="ui">Bot Tổng</b> (dòng đầu) → <b class="ui">Cài đặt</b>.
+    Chọn miền, gõ mức cho từng đài, từng loại. Bấm <b class="ui">Lưu</b>.
+    <span class="note">Có <b class="ui">Sao chép</b> / <b class="ui">Dán</b> để chép mức từ đài này sang đài khác.</span>
+    <figure class="shot"><img src="img/bot/bot-tong.webp" alt="Dòng Bot Tổng và Bot Tổng (dư chuẩn) trong tab Bots" width="360" height="739" loading="lazy"></figure></li>
+  <li><b>Mức riêng một khách:</b> vào <b class="ui">Cài đặt</b> của Bot đó, thẻ <b class="ui">Dư chuẩn</b>.</li>
+  <li>Giữ <b class="ui">Kết nối với dư chuẩn tổng</b> bật nếu Bot này tính chung vào mức của Bot Tổng.</li>
+  <li>Bật <b class="ui">Cài dư chuẩn riêng</b> rồi gõ mức riêng, bấm <b class="ui">Lưu</b>.
+    <span class="note">Bật cả hai thì app lấy mức nhỏ hơn. Ví dụ Bot Tổng 500, Bot này chỉ nhận 100.</span>
+    <figure class="shot"><img src="img/bot/du-chuan.webp" alt="Thẻ Dư chuẩn của Bot: giới hạn đá vòng, Tự động trả tin dư, Kết nối với dư chuẩn tổng, Cài dư chuẩn riêng" width="360" height="739" loading="lazy"></figure></li>
+  <li>Trong lưới còn có <b class="ui">Số bị chặn</b> và số ngoại lệ, dùng giống <a href="du-chuan.html#ngoai-le">dư chuẩn Danh bạ</a>.</li>
+  <li>Hạn chế đá vòng: ở <b class="ui">Giới hạn đá vòng</b> gõ số con tối đa cho <b class="ui">Đá thẳng vòng</b> và <b class="ui">Đá xiên vòng</b>.</li>
+</ol>
+</section>
+
+<h2 id="tin-du">Phần dư: trả lại khách hay giữ lại</h2>
+<section class="box">
+<ol class="steps">
+  <li>Mở <b class="ui">Cài đặt</b> của Bot khách.</li>
+  <li>Công tắc <b class="ui">Tự động trả tin dư</b> bật: phần vượt mức tự trả lại khách, khách không trả tiền phần đó.</li>
+  <li>Tắt công tắc (bấm <b class="ui">Tắt</b> để xác nhận): Bot nhận hết, phần dư bạn tự xử lý.</li>
+  <li>Phần dư một khách: mở Bot đó, tab <b class="ui">Tin dư</b>. Dòng "chưa trả khách" là phần bạn đang giữ.
+    <figure class="shot"><img src="img/bot/chu-tin-du.webp" alt="Tab Tin dư của Bot" width="360" height="739" loading="lazy"></figure></li>
+  <li>Phần dư mọi khách: dòng <b class="ui">Bot Tổng (dư chuẩn)</b> trong tab Bots.</li>
+  <li>Chép phần dư gửi đi: nhấn giữ một thẻ → <b class="ui">Chọn tất cả</b> → <b class="ui">Sao chép</b>, dán gửi chủ.</li>
+  <li>Chép xong bấm <b class="ui">Đánh dấu</b>. Lần sau chỉ chép phần nằm dưới vạch "Tin đánh dấu".
+    <span class="note">Chỉ đánh dấu được trong hôm nay.</span></li>
+</ol>
+</section>
+
+<h2 id="nho-chu">Nhờ chủ trên tạo Bot cho bạn</h2>
+<section class="box">
+<p>Muốn gửi tin (hoặc đẩy phần dư) lên chủ trên qua Bot thì chủ phải tạo Bot cho bạn. Chủ cũng phải dùng Btass.</p>
+<ol class="steps">
+  <li>Gửi tên tài khoản Btass của bạn cho chủ (tên bạn dùng để đăng nhập).</li>
+  <li>Chủ làm theo <a href="#tao-bot-co-tk">Tạo Bot cho khách đã có tài khoản</a>, gõ tên tài khoản của bạn.</li>
+  <li>Bot của chủ hiện ở mục <b class="ui">Chủ</b> trong tab Bots của bạn. Có mấy chủ thì làm mấy lần.</li>
+</ol>
+</section>
+
+<h2 id="chuyen-tiep">Tự đẩy phần dư lên chủ trên</h2>
+<section class="box">
+<p>Cho đại lý: phần dư của khách tự gửi thành tin vào Bot của chủ trên, khỏi chép tay. Làm <a href="#nho-chu">Nhờ chủ trên tạo Bot</a> trước.</p>
+<ol class="steps">
+  <li>Mở <b class="ui">Cài đặt</b> của một Bot khách.</li>
+  <li>Bấm dòng <b class="ui">Tài khoản chủ (chuyển tiếp)</b>, chọn Bot của chủ trên, bấm <b class="ui">Lưu</b> trong bảng chọn.
+    <span class="note">Chọn được tối đa 5 chủ. App gửi phần dư cho chủ đầu tiên còn nhận được.</span>
+    <figure class="shot"><img src="img/bot/cai-dat-thong-tin.webp" alt="Thẻ Thông tin: Tài khoản chủ (chuyển tiếp), Tài khoản xem, Cho khách gửi tin" width="360" height="739" loading="lazy"></figure></li>
+  <li>Bấm <b class="ui">Lưu</b> ở góc trên.</li>
+  <li>Tắt <b class="ui">Tự động trả tin dư</b>. Chỉ phần dư bạn giữ lại mới được đẩy lên chủ.</li>
+  <li>Làm lại cho từng Bot khách muốn đẩy phần dư.</li>
+</ol>
+</section>
+
+<h2 id="tai-khoan-xem">Cho người khác chỉ xem Bot</h2>
+<section class="box">
+<ol class="steps">
+  <li>Người xem cần có tài khoản Btass. Hỏi tên tài khoản của họ.</li>
+  <li>Mở <b class="ui">Cài đặt</b> của Bot, dòng <b class="ui">Tài khoản xem</b> bấm <b class="ui">+ Thêm</b>, gõ tên tài khoản. Tối đa 10 người.</li>
+  <li>Bấm <b class="ui">Lưu</b>. Người xem thấy Bot ở mục <b class="ui">Chủ</b>, không gửi, không sửa được.
+    <div class="shots-row"><figure class="shot"><img src="img/bot/nguoi-xem-1.webp" alt="Tab Bots của người xem: Bot ở mục Chủ" width="360" height="739" loading="lazy"></figure><figure class="shot"><img src="img/bot/nguoi-xem-2.webp" alt="Người xem mở Bot: không có ô gửi tin" width="360" height="739" loading="lazy"></figure></div></li>
+</ol>
+</section>
+
+<h2 id="khoa-gui">Tạm khoá không cho khách gửi tin</h2>
+<section class="box">
+<ol class="steps">
+  <li>Mở <b class="ui">Cài đặt</b> của Bot, bấm công tắc <b class="ui">Cho khách gửi tin</b> → <b class="ui">Tắt</b>.
+    <figure class="shot"><img src="img/bot/khoa-gui.webp" alt="Hộp Tắt chức năng gửi tin, nút Tắt" width="360" height="739" loading="lazy"></figure></li>
+  <li>Xong ngay, không cần Lưu. Khách thấy "Chủ đã khoá chức năng gửi tin của Bot này."</li>
+  <li>Mở lại: bấm công tắc lần nữa → <b class="ui">Mở</b>.</li>
+</ol>
+</section>
+
+<h2 id="tong-ket-bot">Xem thắng thua, tổng kết</h2>
+<section class="box">
+<ol class="steps">
+  <li>Mở Bot. Bấm ô ngày (cạnh tên miền) để xem ngày khác, miền khác.
+    <div class="shots-row"><figure class="shot"><img src="img/bot/chu-tin.webp" alt="Bot của chủ: ô ngày, tab Tin, Tin đã nhận, Tin dư" width="360" height="739" loading="lazy"></figure><figure class="shot"><img src="img/bot/chu-tin-da-nhan.webp" alt="Tab Tin đã nhận của chủ" width="360" height="739" loading="lazy"></figure></div></li>
+  <li>Tab <b class="ui">Tin đã nhận</b>: mỗi tin ghi "Trúng" hoặc "Không trúng" khi có kết quả.</li>
+  <li>Bấm <b class="ui">Tổng kết</b>, chọn <b class="ui">Thu gọn</b> hoặc <b class="ui">Chi tiết</b>, bấm <b class="ui">Sao chép</b> gửi khách.
+    <figure class="shot"><img src="img/bot/tong-ket.webp" alt="Bảng Tổng kết: Thu gọn, Chi tiết, Sao chép" width="360" height="739" loading="lazy"></figure></li>
+  <li>Mọi Bot cùng lúc: <b class="ui">Cài đặt</b> → <b class="ui">Tổng kết từng ngày (Bot)</b> hoặc <b class="ui">Tổng kết nhiều ngày (Bot)</b>.</li>
+</ol>
+</section>
+
+<h2 id="xoa-bot">Xoá Bot</h2>
+<section class="box">
+<ol class="steps">
+  <li>Tab <b class="ui">Bots</b>, mục <b class="ui">Khách</b>: bánh răng ở dòng Bot → <b class="ui">Xoá</b> → xác nhận.
+    <figure class="shot"><img src="img/bot/menu-bot.webp" alt="Bánh răng ở dòng Bot, dòng Xoá" width="360" height="739" loading="lazy"></figure></li>
+</ol>
+<div class="warn">Xoá là mất hết tin của Bot, khách không gửi được nữa. Chỉ muốn tạm ngưng thì dùng <a href="#khoa-gui">Tạm khoá</a>.</div>
+</section>
+    </article>
+    <nav class="pager" aria-label="Chuyển trang"><a class="pager-prev" href="cai-dat-tin.html" rel="prev"><span class="pager-dir">Trang trước</span><span class="pager-title">Cài đặt tin</span></a><a class="pager-next" href="telegram.html" rel="next"><span class="pager-dir">Trang tiếp</span><span class="pager-title">Bot Telegram</span></a></nav>
+    <footer class="site-foot">Btass · Hướng dẫn sử dụng. Cần hỗ trợ: Telegram <a href="https://t.me/btasshelp">@btasshelp</a>.</footer>
+  </main>
+  <aside class="toc" aria-label="Trên trang này">
+    <p class="toc-label">Trên trang này</p>
+    <ul>
+      <li><a href="#bot-la-gi">Bot là gì?</a></li>
+      <li><a href="#goi">Gói Bot</a></li>
+      <li><a href="#tao-bot-moi">Tạo Bot cho khách chưa có tài khoản</a></li>
+      <li><a href="#tao-bot-co-tk">Tạo Bot cho khách đã có tài khoản</a></li>
+      <li><a href="#khach-gui">Khách gửi tin, huỷ tin</a></li>
+      <li><a href="#gio-ngung">Giờ ngưng nhận tin, thời gian cho huỷ</a></li>
+      <li><a href="#du-chuan-bot">Dư chuẩn của Bot</a></li>
+      <li><a href="#tin-du">Phần dư: trả lại khách hay giữ lại</a></li>
+      <li><a href="#nho-chu">Nhờ chủ trên tạo Bot cho bạn</a></li>
+      <li><a href="#chuyen-tiep">Tự đẩy phần dư lên chủ trên</a></li>
+      <li><a href="#tai-khoan-xem">Cho người khác chỉ xem Bot</a></li>
+      <li><a href="#khoa-gui">Tạm khoá không cho khách gửi tin</a></li>
+      <li><a href="#tong-ket-bot">Xem thắng thua, tổng kết</a></li>
+      <li><a href="#xoa-bot">Xoá Bot</a></li>
+    </ul>
+  </aside>
+</div>
+</body>
+</html>

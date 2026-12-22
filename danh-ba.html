@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Khách và Chủ (Danh bạ) – Hướng dẫn Btass</title>
+<link rel="icon" href="favicon.png">
+<meta name="theme-color" content="#ffffff">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="style.css">
+<script src="search-index.js" defer></script>
+<script src="guide.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#content">Bỏ qua, tới nội dung</a>
+<header class="topbar">
+  <button class="icon-btn menu-btn" type="button" aria-label="Mở danh mục" aria-controls="sidebar" aria-expanded="false"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+  <a class="brand" href="index.html"><img src="logo.png" alt="" width="24" height="24"><span class="brand-name">Btass</span><span class="brand-sub">Hướng dẫn</span></a>
+  <button class="icon-btn search-icon" type="button" data-search aria-label="Tìm kiếm"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m20 20-4.2-4.2"/></svg></button>
+</header>
+<div class="layout">
+  <aside class="sidebar" id="sidebar" aria-label="Danh mục hướng dẫn">
+    <button class="search-trigger" type="button" data-search><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m20 20-4.2-4.2"/></svg><span>Tìm kiếm</span><kbd data-kbd>Ctrl K</kbd></button>
+    <nav class="nav">
+      <div class="nav-group"><p class="nav-label">Bắt đầu</p><ul><li><a href="index.html">Bạn là ai?</a></li><li><a href="bat-dau.html">Bắt đầu</a></li></ul></div>
+      <div class="nav-group"><p class="nav-label">Ghi sổ bằng Danh bạ</p><ul><li><a href="danh-ba.html" class="on" aria-current="page">Khách &amp; Chủ</a></li><li><a href="du-chuan.html">Dư chuẩn</a></li><li><a href="ty-le.html">Tỷ lệ</a></li><li><a href="cai-dat-tin.html">Cài đặt tin</a></li></ul></div>
+      <div class="nav-group"><p class="nav-label">Nhận tin tự động</p><ul><li><a href="bot.html">Bot</a></li><li><a href="telegram.html">Bot Telegram</a></li></ul></div>
+      <div class="nav-group"><p class="nav-label">Xem kết quả, cài đặt</p><ul><li><a href="ket-qua.html">Kết quả xổ số</a></li><li><a href="cai-dat.html">Cài đặt</a></li></ul></div>
+    </nav>
+    <p class="sidebar-foot">Cần hỗ trợ? <a href="https://t.me/btasshelp">Telegram @btasshelp</a></p>
+  </aside>
+  <div class="scrim" data-close-drawer></div>
+  <main id="content" class="content">
+    <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="index.html">Hướng dẫn</a><span class="sep" aria-hidden="true">/</span><span>Ghi sổ bằng Danh bạ</span><span class="sep" aria-hidden="true">/</span><span aria-current="page">Khách &amp; Chủ</span></nav>
+    <article class="prose">
+<h1>Khách và Chủ trong Danh bạ</h1>
+<p class="lead">Tab <b class="ui">Danh bạ</b> là sổ ghi của bạn: ai gửi số cho bạn (khách), bạn chuyển số cho ai (chủ).</p>
+
+<div class="table-wrap"><table>
+<tr><th></th><th>Khách</th><th>Chủ (đầu trên)</th></tr>
+<tr><td>Là ai</td><td>Người gửi số cho bạn</td><td>Người bạn chuyển số lên</td></tr>
+<tr><td>Thua</td><td>Khách trả bạn: bạn <b>Thu</b></td><td>Bạn trả chủ: bạn <b>Bù</b></td></tr>
+<tr><td>Trúng</td><td>Bạn trả khách: bạn <b>Bù</b></td><td>Chủ trả bạn: bạn <b>Thu</b></td></tr>
+</table></div>
+<p>Thu và Bù luôn tính theo góc nhìn của bạn. Cuối ngày cộng cả khách lẫn chủ là ra bạn lãi hay lỗ.</p>
+
+<h2 id="tao-khach">Tạo khách</h2>
+<section class="box">
+<ol class="steps">
+  <li>Vào tab <b class="ui">Danh bạ</b>, bấm <b class="ui">+</b> ở góc trên, chọn <b class="ui">Tạo khách</b>.
+    <span class="note">Danh bạ còn trống thì bấm <b class="ui">Tạo ngay</b> giữa màn hình.</span>
+    <figure class="shot"><img src="img/danh-ba/tao-khach-1.webp" alt="Tab Danh bạ, nút + ở góc trên" width="360" height="739" loading="lazy"></figure>
+    <figure class="shot"><img src="img/danh-ba/tao-khach-2.webp" alt="Bảng chọn: Tạo khách, Tạo chủ, Tạo Bot, Tách số" width="360" height="739" loading="lazy"></figure></li>
+  <li>Gõ <b class="ui">Tên</b> (ít nhất 3 chữ). <b class="ui">Số điện thoại</b> không bắt buộc.
+    <figure class="shot"><img src="img/danh-ba/tao-khach-3.webp" alt="Màn Tạo khách: ô Tên, nút Lưu" width="360" height="739" loading="lazy"></figure></li>
+  <li>Sửa giá (cò, trúng) của từng miền nếu khác giá mặc định. <a href="ty-le.html">Xem trang Tỷ lệ</a>
+    <figure class="shot"><img src="img/danh-ba/tao-khach-4.webp" alt="Bảng giá Miền Nam: cột Cò, cột Trúng" width="360" height="739" loading="lazy"></figure></li>
+  <li>Bấm <b class="ui">Lưu</b>. App báo "Đã lưu thành công!".
+    <figure class="shot"><img src="img/danh-ba/tao-khach-5.webp" alt="Thông báo Đã lưu thành công, nút OK" width="360" height="739" loading="lazy"></figure></li>
+</ol>
+<div class="tip">Có khách giá giống khách cũ: bấm bánh răng ở dòng khách cũ → <b class="ui">Tạo khách mới theo tỷ lệ của người này</b>.
+App chép sẵn cả bảng giá, bạn chỉ gõ tên.</div>
+</section>
+
+<h2 id="tao-chu">Tạo chủ</h2>
+<section class="box">
+<ol class="steps">
+  <li>Tab <b class="ui">Danh bạ</b> → <b class="ui">+</b> → <b class="ui">Tạo chủ</b>.
+    <figure class="shot"><img src="img/danh-ba/tao-chu-1.webp" alt="Bảng chọn, dòng Tạo chủ" width="360" height="739" loading="lazy"></figure></li>
+  <li>Gõ tên, đặt giá theo giá <b>chủ tính cho bạn</b>, bấm <b class="ui">Lưu</b>.</li>
+  <li>Chủ hiện ở mục <b class="ui">Chủ</b>, cuối Danh bạ.
+    <figure class="shot"><img src="img/danh-ba/tao-chu-2.webp" alt="Danh bạ: mục Chủ ở cuối, có Chủ Hai" width="360" height="739" loading="lazy"></figure></li>
+</ol>
+<span class="note">Khách và chủ được trùng tên. Không đổi được khách thành chủ: muốn đổi thì tạo chủ mới theo tỷ lệ của người đó.</span>
+</section>
+
+<h2 id="nhap-tin">Nhập tin</h2>
+<section class="box">
+<ol class="steps">
+  <li>Trong Danh bạ, bấm vào khách (hoặc chủ). Kiểm tra dòng miền và ngày ở trên đúng chưa.</li>
+  <li>Bấm nút <b class="ui">+</b> tròn ở góc dưới.
+    <figure class="shot"><img src="img/danh-ba/nhap-tin-1.webp" alt="Màn hình khách: dòng miền và ngày (1), nút + tròn (2)" width="360" height="739" loading="lazy"></figure></li>
+  <li>Dán hoặc gõ tin. Chữ <b>tô đỏ</b> là chỗ viết sai, phía dưới có câu báo lỗi và nút sửa nhanh.
+    <span class="note">Đài chạy hôm nay hiện trên cùng. Công tắc <b class="ui">Đơn vị có n</b> bật thì tiền phải có chữ n (10n).</span>
+    <figure class="shot"><img src="img/danh-ba/nhap-tin-loi.webp" alt="Tin viết sai: chữ sai tô đỏ, câu báo lỗi ở dưới" width="360" height="739" loading="lazy"><figcaption>Viết sai: chỗ sai tô đỏ, dưới ô có câu báo lỗi.</figcaption></figure>
+    <figure class="shot"><img src="img/danh-ba/nhap-tin-2.webp" alt="Tin đúng: dòng chữ xanh Tin hợp lệ, nút Tiếp tục" width="360" height="739" loading="lazy"><figcaption>Viết đúng: dòng chữ xanh "Tin hợp lệ".</figcaption></figure></li>
+  <li>Bấm <b class="ui">Tiếp tục</b>. Bảng "Vui lòng kiểm tra lại" hiện từng đài, từng số, tiền xác.
+    <figure class="shot"><img src="img/danh-ba/nhap-tin-3.webp" alt="Bảng Vui lòng kiểm tra lại, nút Xác nhận" width="360" height="739" loading="lazy"></figure></li>
+  <li>Đúng rồi thì bấm <b class="ui">Xác nhận</b>. App báo "Tin đã được tạo".
+    <figure class="shot"><img src="img/danh-ba/nhap-tin-4.webp" alt="Tin mới nằm đầu danh sách, bảng Xác, Qua cò, Trúng ở trên tự cộng" width="360" height="739" loading="lazy"></figure></li>
+</ol>
+<div class="tip">Một lần dán được nhiều tin. Mỗi lần chỉ một miền: tin của miền khác thì đổi miền ở trên rồi dán riêng.</div>
+</section>
+
+<h2 id="sua-tin">Sửa, xoá, sao chép một tin</h2>
+<p>Mỗi tin trong danh sách có nút <b class="ui">Sao chép</b>, <b class="ui">Sửa</b>, <b class="ui">Xoá</b>. Bấm vào tin để mở
+<b class="ui">Chi tiết tin</b>: xem từng số trúng trượt, xem tỷ lệ đã dùng cho tin này.</p>
+<div class="shots-row">
+<figure class="shot"><img src="img/danh-ba/sua-tin-1.webp" alt="Thẻ tin với ba nút Sao chép, Sửa, Xoá" width="360" height="739" loading="lazy"><figcaption>Ba nút ở mỗi tin.</figcaption></figure>
+<figure class="shot"><img src="img/danh-ba/chi-tiet-tin.webp" alt="Chi tiết tin: Xem tỷ lệ, bảng từng số" width="360" height="739" loading="lazy"><figcaption>Bấm vào tin: Chi tiết tin.</figcaption></figure>
+<figure class="shot"><img src="img/danh-ba/xoa-tin.webp" alt="Hộp hỏi Xoá tin" width="360" height="739" loading="lazy"><figcaption>Xoá: app hỏi lại trước khi xoá.</figcaption></figure>
+</div>
+<div class="warn">Đổi <a href="cai-dat-tin.html">Cài đặt tin</a> không làm đổi tin đã lưu. Nhưng khi bấm <b class="ui">Sửa</b> rồi lưu lại,
+tin được đọc lại theo cài đặt hiện tại.</div>
+
+<h2 id="chuyen-tin">Chọn nhiều tin, chuyển tin</h2>
+<section class="box">
+<ol class="steps">
+  <li>Bấm vòng tròn bên trái các tin muốn chọn. Thanh đen hiện "Đã chọn N tin".
+    <figure class="shot"><img src="img/danh-ba/chon-nhieu-1.webp" alt="Thanh đen Đã chọn 1 tin với các nút Sao chép, Chuyển, Chuyển và Xoá, Xoá" width="360" height="739" loading="lazy"></figure></li>
+  <li>Chọn việc: <b class="ui">Sao chép</b>, <b class="ui">Chuyển</b>, <b class="ui">Chuyển &amp; Xoá</b> hoặc <b class="ui">Xoá</b>.</li>
+  <li>Chuyển: chọn người nhận (khách hay chủ đều được). Tin chuyển sang giữ nguyên nội dung và ngày, nhưng tính tiền
+    theo giá của người nhận.
+    <figure class="shot"><img src="img/danh-ba/chon-nhieu-2.webp" alt="Màn Chuyển tin: danh sách khách và chủ để chọn người nhận" width="360" height="739" loading="lazy"></figure>
+    <span class="note"><b class="ui">Chuyển &amp; Xoá</b> xoá luôn tin ở người cũ.</span></li>
+</ol>
+<p>Cách dùng thường gặp: chép phần vượt dư chuẩn của khách (xem <a href="du-chuan.html#xem-phan-vuot">Dư chuẩn</a>) rồi dán
+thành tin mới ở chủ.</p>
+</section>
+
+<h2 id="tong-ket">Tổng kết một người trong ngày</h2>
+<section class="box">
+<ol class="steps">
+  <li>Mở khách (hoặc chủ), bấm <b class="ui">Tổng kết</b> cạnh dòng miền, ngày.
+    <figure class="shot"><img src="img/danh-ba/tong-ket-1.webp" alt="Nút Tổng kết ở màn hình khách" width="360" height="739" loading="lazy"></figure></li>
+  <li>Chọn <b class="ui">Thu gọn</b> (ngắn) hoặc <b class="ui">Chi tiết</b> (từng đài, từng số trúng).</li>
+  <li>Tuỳ chọn: <b class="ui">Tách 2c, 3c, 4c</b> (tách riêng tiền từng loại), <b class="ui">Xác (qua cò)</b>.</li>
+  <li>Khách còn nợ cũ thì gõ vào ô <b class="ui">Còn nợ</b>, app cộng vào kết quả.</li>
+  <li>Bấm <b class="ui">Sao chép</b> rồi dán gửi khách qua Zalo.
+    <figure class="shot"><img src="img/danh-ba/tong-ket-2.webp" alt="Bảng Tổng kết: Thu gọn, Chi tiết, nút Sao chép, ô Còn nợ" width="360" height="739" loading="lazy"></figure></li>
+</ol>
+<span class="note">Miền chưa có đủ kết quả xổ số thì tin còn chờ, chưa tính trúng trượt.</span>
+</section>
+
+<h2 id="tong-ket-ngay">Tổng kết cả ngày, nhiều ngày</h2>
+<p><b class="ui">Cài đặt</b> → <b class="ui">Tổng kết từng ngày</b> (một ngày) hoặc <b class="ui">Tổng kết nhiều ngày</b> (một khoảng
+ngày). Bảng có mỗi người một dòng, mỗi miền một cột. Khách ở trên, chủ ở dưới, dòng cuối là tổng lãi lỗ của bạn.
+Bật <b class="ui">Hiển thị toàn bộ danh bạ</b> để hiện cả người không có tin.</p>
+<div class="shots-row">
+<figure class="shot"><img src="img/danh-ba/tong-ket-ngay-1.webp" alt="Tab Cài đặt: Tổng kết từng ngày, Tổng kết nhiều ngày" width="360" height="739" loading="lazy"></figure>
+<figure class="shot"><img src="img/danh-ba/tong-ket-ngay-2.webp" alt="Bảng Tổng kết từng ngày: mỗi người một dòng, mỗi miền một cột" width="360" height="739" loading="lazy"></figure>
+</div>
+
+<h2 id="tach-so">Tách số đá</h2>
+<p>Màn hình khách → <b class="ui">Tách số</b>. Dán tin đá vòng (ví dụ <code>2d 11 12 13 14 15 da 10n</code>), chọn
+<b class="ui">Vòng lớn nhất</b> 4, 3 hoặc 2, bấm <b class="ui">Bắt đầu tách</b>. App chia thành các nhóm nhỏ, bấm
+<b class="ui">Sao chép</b> để gửi đi. Công cụ này không lưu gì.</p>
+<div class="shots-row">
+<figure class="shot"><img src="img/danh-ba/tach-so-1.webp" alt="Nút Tách số ở màn hình khách" width="360" height="739" loading="lazy"></figure>
+<figure class="shot"><img src="img/danh-ba/tach-so-2.webp" alt="Màn Tách số: ô dán tin đá" width="360" height="739" loading="lazy"></figure>
+</div>
+
+<h2 id="xoa">Xoá khách, xoá chủ</h2>
+<p>Bấm bánh răng ở dòng người đó → <b class="ui">Xoá</b> → xác nhận. Mọi tin của người đó cũng bị xoá.</p>
+<div class="shots-row">
+<figure class="shot"><img src="img/danh-ba/xoa-1.webp" alt="Bánh răng ở dòng khách mở bảng: Chỉnh tỷ lệ, Xoá, Tạo khách mới theo tỷ lệ" width="360" height="739" loading="lazy"></figure>
+<figure class="shot"><img src="img/danh-ba/xoa-2.webp" alt="Hộp hỏi xác nhận xoá" width="360" height="739" loading="lazy"></figure>
+</div>
+    </article>
+    <nav class="pager" aria-label="Chuyển trang"><a class="pager-prev" href="bat-dau.html" rel="prev"><span class="pager-dir">Trang trước</span><span class="pager-title">Bắt đầu</span></a><a class="pager-next" href="du-chuan.html" rel="next"><span class="pager-dir">Trang tiếp</span><span class="pager-title">Dư chuẩn</span></a></nav>
+    <footer class="site-foot">Btass · Hướng dẫn sử dụng. Cần hỗ trợ: Telegram <a href="https://t.me/btasshelp">@btasshelp</a>.</footer>
+  </main>
+  <aside class="toc" aria-label="Trên trang này">
+    <p class="toc-label">Trên trang này</p>
+    <ul>
+      <li><a href="#tao-khach">Tạo khách</a></li>
+      <li><a href="#tao-chu">Tạo chủ</a></li>
+      <li><a href="#nhap-tin">Nhập tin</a></li>
+      <li><a href="#sua-tin">Sửa, xoá, sao chép một tin</a></li>
+      <li><a href="#chuyen-tin">Chọn nhiều tin, chuyển tin</a></li>
+      <li><a href="#tong-ket">Tổng kết một người trong ngày</a></li>
+      <li><a href="#tong-ket-ngay">Tổng kết cả ngày, nhiều ngày</a></li>
+      <li><a href="#tach-so">Tách số đá</a></li>
+      <li><a href="#xoa">Xoá khách, xoá chủ</a></li>
+    </ul>
+  </aside>
+</div>
+</body>
+</html>

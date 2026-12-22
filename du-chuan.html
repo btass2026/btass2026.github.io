@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dư chuẩn – Hướng dẫn Btass</title>
+<link rel="icon" href="favicon.png">
+<meta name="theme-color" content="#ffffff">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="style.css">
+<script src="search-index.js" defer></script>
+<script src="guide.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#content">Bỏ qua, tới nội dung</a>
+<header class="topbar">
+  <button class="icon-btn menu-btn" type="button" aria-label="Mở danh mục" aria-controls="sidebar" aria-expanded="false"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+  <a class="brand" href="index.html"><img src="logo.png" alt="" width="24" height="24"><span class="brand-name">Btass</span><span class="brand-sub">Hướng dẫn</span></a>
+  <button class="icon-btn search-icon" type="button" data-search aria-label="Tìm kiếm"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m20 20-4.2-4.2"/></svg></button>
+</header>
+<div class="layout">
+  <aside class="sidebar" id="sidebar" aria-label="Danh mục hướng dẫn">
+    <button class="search-trigger" type="button" data-search><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m20 20-4.2-4.2"/></svg><span>Tìm kiếm</span><kbd data-kbd>Ctrl K</kbd></button>
+    <nav class="nav">
+      <div class="nav-group"><p class="nav-label">Bắt đầu</p><ul><li><a href="index.html">Bạn là ai?</a></li><li><a href="bat-dau.html">Bắt đầu</a></li></ul></div>
+      <div class="nav-group"><p class="nav-label">Ghi sổ bằng Danh bạ</p><ul><li><a href="danh-ba.html">Khách &amp; Chủ</a></li><li><a href="du-chuan.html" class="on" aria-current="page">Dư chuẩn</a></li><li><a href="ty-le.html">Tỷ lệ</a></li><li><a href="cai-dat-tin.html">Cài đặt tin</a></li></ul></div>
+      <div class="nav-group"><p class="nav-label">Nhận tin tự động</p><ul><li><a href="bot.html">Bot</a></li><li><a href="telegram.html">Bot Telegram</a></li></ul></div>
+      <div class="nav-group"><p class="nav-label">Xem kết quả, cài đặt</p><ul><li><a href="ket-qua.html">Kết quả xổ số</a></li><li><a href="cai-dat.html">Cài đặt</a></li></ul></div>
+    </nav>
+    <p class="sidebar-foot">Cần hỗ trợ? <a href="https://t.me/btasshelp">Telegram @btasshelp</a></p>
+  </aside>
+  <div class="scrim" data-close-drawer></div>
+  <main id="content" class="content">
+    <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="index.html">Hướng dẫn</a><span class="sep" aria-hidden="true">/</span><span>Ghi sổ bằng Danh bạ</span><span class="sep" aria-hidden="true">/</span><span aria-current="page">Dư chuẩn</span></nav>
+    <article class="prose">
+<h1>Dư chuẩn</h1>
+<p class="lead">Dư chuẩn là mức tiền tối đa bạn nhận cho mỗi con số. Phần ghi vượt mức gọi là phần dư: bạn trả lại khách
+hoặc chuyển lên chủ.</p>
+
+<div class="tip"><b>Ví dụ.</b> Dư chuẩn "2c Lo" của đài Tây Ninh là 200. Khách ghi <code>tn 12 b 300n</code>. Bạn nhận 200n,
+phần dư là 100n.</div>
+
+<p>Trang này nói về dư chuẩn trong <b class="ui">Danh bạ</b>. Dư chuẩn của Bot đặt ở chỗ khác:
+<a href="bot.html#du-chuan-bot">xem trang Bot</a>.</p>
+
+<h2 id="cai-dat">Đặt dư chuẩn cho một khách</h2>
+<section class="box">
+<ol class="steps">
+  <li>Mở khách trong Danh bạ. Ở thanh <b class="ui">Tin</b> / <b class="ui">Dư chuẩn</b>, bấm nút bánh răng bên phải.
+    <span class="note">Hoặc: bánh răng ở dòng khách → <b class="ui">Chỉnh tỷ lệ</b> → <b class="ui">Dư chuẩn riêng của khách</b>.</span>
+    <figure class="shot"><img src="img/du-chuan/cai-dat-1.webp" alt="Màn khách, nút bánh răng cạnh tab Dư chuẩn" width="360" height="739" loading="lazy"></figure></li>
+  <li>Màn "Cài đặt dư chuẩn" hiện các đài xổ của miền và ngày đang chọn. Mỗi đài có một lưới ô.</li>
+  <li>Gõ mức vào từng ô, ví dụ ô <b class="ui">2c Lo</b> gõ 200. Để <b>trống</b> nghĩa là không giới hạn.</li>
+  <li>Bấm <b class="ui">Lưu</b>.
+    <figure class="shot"><img src="img/du-chuan/cai-dat-2.webp" alt="Màn Cài đặt dư chuẩn: lưới ô theo đài, nút Lưu" width="360" height="739" loading="lazy"></figure></li>
+</ol>
+<p>Khách chưa đặt gì thì mọi ô mặc định là 200.</p>
+<div class="tip">Đặt xong một đài, bấm <b class="ui">Sao chép</b> ở đài đó rồi <b class="ui">Dán</b> sang đài khác cho nhanh.</div>
+</section>
+
+<h3>Các ô trong lưới</h3>
+<div class="table-wrap"><table>
+<tr><th>Ô</th><th>Nghĩa</th></tr>
+<tr><td>2c Đầu, 2c Đuôi</td><td>Đầu, đuôi 2 con</td></tr>
+<tr><td>2c Lo, 3c Lo, 4c Lo</td><td>Bao lô 2, 3, 4 con</td></tr>
+<tr><td>2c 7Lo, 2c 8Lo, 3c 6Lo, 3c 7Lo, 3c 10Lo</td><td>Bảy lô, tám lô, sáu lô, mười lô</td></tr>
+<tr><td>3c Đầu, 3c Đuôi</td><td>Xỉu chủ đầu, đuôi</td></tr>
+<tr><td>4c LoDB</td><td>Lô đặc biệt</td></tr>
+<tr><td>2c Xi2, Xi3, Xi4</td><td>Xiên 2, 3, 4</td></tr>
+<tr><td>ĐáT, ĐáX</td><td>Đá thẳng, đá xiên</td></tr>
+</table></div>
+
+<h2 id="ngoai-le">Mức riêng cho vài số (số ngoại lệ)</h2>
+<section class="box">
+<ol class="steps">
+  <li>Trong lưới, bấm chữ <b class="ui">0 ngoại lệ</b> dưới ô muốn đặt.
+    <figure class="shot"><img src="img/du-chuan/ngoai-le-1.webp" alt="Chữ 0 ngoại lệ dưới ô" width="360" height="739" loading="lazy"></figure></li>
+  <li>Bấm <b class="ui">Thêm số ngoại lệ</b>, gõ <b class="ui">Số</b> và <b class="ui">Giá trị</b>. Ví dụ số 79 chỉ nhận 50.
+    <span class="note">Đá ghi dạng <code>12-34</code>, xiên 3 ghi <code>12-34-56</code>.</span>
+    <figure class="shot"><img src="img/du-chuan/ngoai-le-2.webp" alt="Bảng số ngoại lệ, nút Thêm số ngoại lệ" width="360" height="739" loading="lazy"></figure></li>
+  <li>Bấm <b class="ui">Lưu</b> trong bảng, rồi <b class="ui">Lưu</b> ở góc trên.</li>
+</ol>
+</section>
+
+<h2 id="so-chan">Không nhận một số (số bị chặn)</h2>
+<section class="box">
+<ol class="steps">
+  <li>Kéo xuống cuối màn "Cài đặt dư chuẩn", bấm <b class="ui">Số bị chặn</b>.
+    <figure class="shot"><img src="img/du-chuan/so-chan-1.webp" alt="Dòng Số bị chặn cuối màn" width="360" height="739" loading="lazy"></figure></li>
+  <li>Chọn đài, rồi chọn loại (ví dụ 2c Lo).
+    <div class="shots-row"><figure class="shot"><img src="img/du-chuan/so-chan-2.webp" alt="Chọn đài: HCM, DT, CM" width="360" height="739" loading="lazy"></figure><figure class="shot"><img src="img/du-chuan/so-chan-3.webp" alt="Chọn loại: 2c Lo" width="360" height="739" loading="lazy"></figure></div></li>
+  <li>Gõ các số, cách nhau bằng dấu cách hoặc dấu phẩy, bấm <b class="ui">Thêm số chặn</b>.
+    <figure class="shot"><img src="img/du-chuan/so-chan-4.webp" alt="Bảng HCM - 2c Lo: ô số chặn, nút Thêm số chặn" width="360" height="739" loading="lazy"></figure></li>
+  <li>Bấm <b class="ui">Lưu</b>. Số bị chặn coi như mức 0: ghi bao nhiêu cũng thành phần dư.</li>
+</ol>
+</section>
+
+<h2 id="xem-phan-vuot">Xem và gửi phần dư</h2>
+<section class="box">
+<ol class="steps">
+  <li>Mở khách, chọn tab <b class="ui">Dư chuẩn</b>.
+    <figure class="shot"><img src="img/du-chuan/phan-du.webp" alt="Tab Dư chuẩn: mỗi tin một thẻ" width="360" height="739" loading="lazy"></figure></li>
+  <li>Mỗi tin một thẻ. Phần vượt mức hiện màu đỏ, viết sẵn đúng cách ghi tin. Tin không vượt ghi "Không có dư chuẩn".</li>
+  <li>Bấm biểu tượng sao chép ở thẻ, dán gửi chủ qua Zalo, hoặc dán thành tin mới ở chủ trong Danh bạ.</li>
+</ol>
+<span class="note">Dư chuẩn tính riêng từng khách, theo thứ tự tin trong ngày: tin nào làm vượt mức thì tin đó có phần dư.</span>
+</section>
+    </article>
+    <nav class="pager" aria-label="Chuyển trang"><a class="pager-prev" href="danh-ba.html" rel="prev"><span class="pager-dir">Trang trước</span><span class="pager-title">Khách &amp; Chủ</span></a><a class="pager-next" href="ty-le.html" rel="next"><span class="pager-dir">Trang tiếp</span><span class="pager-title">Tỷ lệ</span></a></nav>
+    <footer class="site-foot">Btass · Hướng dẫn sử dụng. Cần hỗ trợ: Telegram <a href="https://t.me/btasshelp">@btasshelp</a>.</footer>
+  </main>
+  <aside class="toc" aria-label="Trên trang này">
+    <p class="toc-label">Trên trang này</p>
+    <ul>
+      <li><a href="#cai-dat">Đặt dư chuẩn cho một khách</a></li>
+      <li><a href="#ngoai-le">Mức riêng cho vài số (số ngoại lệ)</a></li>
+      <li><a href="#so-chan">Không nhận một số (số bị chặn)</a></li>
+      <li><a href="#xem-phan-vuot">Xem và gửi phần dư</a></li>
+    </ul>
+  </aside>
+</div>
+</body>
+</html>

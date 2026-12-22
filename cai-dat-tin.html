@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cài đặt tin – Hướng dẫn Btass</title>
+<link rel="icon" href="favicon.png">
+<meta name="theme-color" content="#ffffff">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="style.css">
+<script src="search-index.js" defer></script>
+<script src="guide.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#content">Bỏ qua, tới nội dung</a>
+<header class="topbar">
+  <button class="icon-btn menu-btn" type="button" aria-label="Mở danh mục" aria-controls="sidebar" aria-expanded="false"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+  <a class="brand" href="index.html"><img src="logo.png" alt="" width="24" height="24"><span class="brand-name">Btass</span><span class="brand-sub">Hướng dẫn</span></a>
+  <button class="icon-btn search-icon" type="button" data-search aria-label="Tìm kiếm"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m20 20-4.2-4.2"/></svg></button>
+</header>
+<div class="layout">
+  <aside class="sidebar" id="sidebar" aria-label="Danh mục hướng dẫn">
+    <button class="search-trigger" type="button" data-search><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m20 20-4.2-4.2"/></svg><span>Tìm kiếm</span><kbd data-kbd>Ctrl K</kbd></button>
+    <nav class="nav">
+      <div class="nav-group"><p class="nav-label">Bắt đầu</p><ul><li><a href="index.html">Bạn là ai?</a></li><li><a href="bat-dau.html">Bắt đầu</a></li></ul></div>
+      <div class="nav-group"><p class="nav-label">Ghi sổ bằng Danh bạ</p><ul><li><a href="danh-ba.html">Khách &amp; Chủ</a></li><li><a href="du-chuan.html">Dư chuẩn</a></li><li><a href="ty-le.html">Tỷ lệ</a></li><li><a href="cai-dat-tin.html" class="on" aria-current="page">Cài đặt tin</a></li></ul></div>
+      <div class="nav-group"><p class="nav-label">Nhận tin tự động</p><ul><li><a href="bot.html">Bot</a></li><li><a href="telegram.html">Bot Telegram</a></li></ul></div>
+      <div class="nav-group"><p class="nav-label">Xem kết quả, cài đặt</p><ul><li><a href="ket-qua.html">Kết quả xổ số</a></li><li><a href="cai-dat.html">Cài đặt</a></li></ul></div>
+    </nav>
+    <p class="sidebar-foot">Cần hỗ trợ? <a href="https://t.me/btasshelp">Telegram @btasshelp</a></p>
+  </aside>
+  <div class="scrim" data-close-drawer></div>
+  <main id="content" class="content">
+    <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="index.html">Hướng dẫn</a><span class="sep" aria-hidden="true">/</span><span>Ghi sổ bằng Danh bạ</span><span class="sep" aria-hidden="true">/</span><span aria-current="page">Cài đặt tin</span></nav>
+    <article class="prose">
+<h1>Cài đặt tin</h1>
+<p class="lead">Các công tắc để app đọc tin theo đúng thói quen ghi của khách bạn.</p>
+
+<h2 id="mo">Mở Cài đặt tin</h2>
+<ul>
+  <li>Màn nhập tin → nút <b class="ui">Cài đặt tin</b> ở trên cùng.</li>
+  <li>Hoặc <b class="ui">Cài đặt</b> → <b class="ui">Cài đặt chung</b> (có gần đủ các công tắc, trừ "ab là đầu đuôi").</li>
+</ul>
+<figure class="shot"><img src="img/cai-dat-tin/mo-1.webp" alt="Màn nhập tin, nút Cài đặt tin ở góc trên" width="360" height="739" loading="lazy"></figure>
+<div class="warn">
+<b>Cần biết trước khi bật:</b>
+<ul>
+  <li>Công tắc áp cho <b>mọi khách</b> bạn nhập tay, trừ khách đã bật <a href="#cach-ghi-rieng">Cách ghi riêng</a>.</li>
+  <li>Bạn dùng Bot Telegram: công tắc <b>không</b> áp cho tin Telegram, bot đọc theo mặc định (như khi tắt hết công tắc).</li>
+  <li>Bật, tắt là lưu ngay. Mặc định tất cả đều tắt.</li>
+  <li>Tin đã lưu không đổi. Nhưng bấm <b class="ui">Sửa</b> một tin cũ rồi lưu, tin đó được đọc lại theo công tắc hiện tại.</li>
+  <li>Vài công tắc làm đổi tiền rất nhiều (đánh dấu ⚠ bên dưới). Thử với một tin mẫu, xem bảng "Vui lòng kiểm tra lại" trước khi dùng thật.</li>
+</ul>
+</div>
+
+<h2 id="cong-tac">11 công tắc</h2>
+<div class="shots-row"><figure class="shot"><img src="img/cai-dat-tin/cong-tac-1.webp" alt="Màn Cài đặt tin, phần đầu danh sách công tắc" width="360" height="739" loading="lazy"></figure><figure class="shot"><img src="img/cai-dat-tin/cong-tac-2.webp" alt="Màn Cài đặt tin, phần cuối danh sách công tắc" width="360" height="739" loading="lazy"></figure></div>
+<div class="table-wrap"><table>
+<tr><th>#</th><th>Công tắc</th><th>Bật thì</th><th>Tắt thì</th></tr>
+<tr><td>1</td><td>Tự làm gọn tin khi "dán"</td><td>Dán <code>TN 12.b5n</code> thì ô nhập thành <code>tn 12 b 5n</code></td><td>Giữ nguyên chữ đã dán (vẫn đọc đúng)</td></tr>
+<tr><td>2</td><td>"dc" là đầu cuối</td><td><code>tn 12 dc 5n</code> = 12 đầu đuôi 5n. Đài chính phải ghi <code>dchinh</code></td><td><code>dc</code> là đài chính</td></tr>
+<tr><td>3</td><td>"dd" nhận luôn 3 con</td><td><code>tn 123 dd 5n</code> = đầu đuôi 3 con (tính như xỉu chủ)</td><td>Báo lỗi "Đầu đuôi chỉ áp dụng cho 2 con."</td></tr>
+<tr><td>4 ⚠</td><td>"da" là đá thẳng</td><td><code>2d 12 34 da 1n</code> = đá thẳng ở từng đài (2 cược)</td><td>Nhiều đài thì <code>da</code> là đá xiên (1 cược)</td></tr>
+<tr><td>5</td><td>"k" là ngàn</td><td><code>10k</code> = 10n. Không dùng <code>k</code> để kéo số được nữa</td><td><code>11k19</code> là kéo từ 11 tới 19</td></tr>
+<tr><td>6</td><td>Ghi tắt đầu đuôi bằng dấu "-"</td><td><code>11-5-10</code> = 11 đầu 5n, đuôi 10n. <code>11-5-5</code> = đầu đuôi 5n</td><td>Dấu <code>-</code> chỉ là dấu cách</td></tr>
+<tr><td>7 ⚠</td><td>Cho phép dấu ";" ngăn cách cụm số đá</td><td><code>tn 12 34 ; 56 78 da 1n</code> = 2 cặp: 12-34 và 56-78</td><td>Bỏ dấu <code>;</code>: 4 số đá vòng thành 6 cặp</td></tr>
+<tr><td>8 ⚠</td><td>x là bao</td><td><code>tn 12x100</code> = 12 bao 100n. <code>123 x</code> là bao 3 con</td><td><code>x</code> là xỉu chủ</td></tr>
+<tr><td>9</td><td>Hiển thị màu sắc cho tin</td><td>Ô nhập: tên đài chữ xanh, tiền chữ cam</td><td>Chữ đen (tên đài vẫn nền xám)</td></tr>
+<tr><td>10</td><td>Tách chi tiết 2c khi sao chép</td><td>Bảng tổng kết tách riêng 2c, ĐáT, ĐáX, 3c, 4c, Xi2-4</td><td>Gộp thành 2c và 3c. Giống ô "Tách 2c, 3c, 4c" trong Tổng kết</td></tr>
+<tr><td>11 ⚠</td><td>"ab" là đầu đuôi, "c" là bao</td><td><code>ab</code> đầu đuôi, <code>a</code> đầu, <b><code>b</code> là đuôi</b>, <code>c</code> là bao</td><td><code>b</code> là bao</td></tr>
+</table></div>
+<div class="warn">Công tắc 11 đổi nghĩa chữ <code>b</code> từ <b>bao</b> thành <b>đuôi</b>. Chỉ một vài khách ghi
+kiểu này thì dùng <a href="#cach-ghi-rieng">Cách ghi riêng</a>, đừng bật chung.</div>
+
+<h2 id="cach-ghi-rieng">Cách ghi riêng cho một khách</h2>
+<section class="box">
+<p>Dùng khi chỉ một vài khách ghi khác, ví dụ <code>x</code> là bao, <code>10k</code> là 10 ngàn. Khách khác không bị ảnh hưởng.</p>
+<ol class="steps">
+  <li>Danh bạ → bánh răng ở dòng khách → <b class="ui">Chỉnh tỷ lệ</b>. Bật <b class="ui">Cách ghi riêng</b>, ngay dưới tên và số điện thoại.
+    <figure class="shot"><img src="img/cai-dat-tin/cach-ghi-rieng.webp" alt="Màn Chỉnh tỷ lệ, công tắc Cách ghi riêng" width="360" height="739" loading="lazy"></figure></li>
+  <li>Bật các công tắc đúng với cách khách ghi. Mới bật thì tất cả đều tắt.</li>
+  <li>Bấm <b class="ui">Lưu</b>. Từ đó màn nhập tin của khách hiện dòng "Đang đọc: x là bao, …".</li>
+</ol>
+<span class="note">Áp cho tin bạn nhập tay, và cả tin Bot Telegram của khách đó nếu bạn dùng Telegram. Khi đã bật, "Cài đặt tin" chung không còn tác dụng với khách này.</span>
+</section>
+
+<h2 id="man-nhap">Hai công tắc trên màn nhập tin</h2>
+<figure class="shot"><img src="img/cai-dat-tin/man-nhap.webp" alt="Công tắc Đơn vị có n và Tách t1, t2 trên màn nhập tin" width="360" height="739" loading="lazy"></figure>
+<div class="table-wrap"><table>
+<tr><th>Công tắc</th><th>Nghĩa</th></tr>
+<tr><td><b class="ui">Đơn vị có n</b></td><td>Bật: tiền bắt buộc có chữ <code>n</code> (<code>10n</code>). Giúp tránh nhầm số với tiền. Khách có Cách ghi riêng thì công tắc này nằm trong màn sửa khách.</td></tr>
+<tr><td><b class="ui">Tách t1, t2...</b></td><td>Bật: tin có ghi <code>t1</code>, <code>t2</code>… được lưu thành nhiều tin riêng. Tắt: gộp thành một tin.</td></tr>
+</table></div>
+    </article>
+    <nav class="pager" aria-label="Chuyển trang"><a class="pager-prev" href="ty-le.html" rel="prev"><span class="pager-dir">Trang trước</span><span class="pager-title">Tỷ lệ</span></a><a class="pager-next" href="bot.html" rel="next"><span class="pager-dir">Trang tiếp</span><span class="pager-title">Bot</span></a></nav>
+    <footer class="site-foot">Btass · Hướng dẫn sử dụng. Cần hỗ trợ: Telegram <a href="https://t.me/btasshelp">@btasshelp</a>.</footer>
+  </main>
+  <aside class="toc" aria-label="Trên trang này">
+    <p class="toc-label">Trên trang này</p>
+    <ul>
+      <li><a href="#mo">Mở Cài đặt tin</a></li>
+      <li><a href="#cong-tac">11 công tắc</a></li>
+      <li><a href="#cach-ghi-rieng">Cách ghi riêng cho một khách</a></li>
+      <li><a href="#man-nhap">Hai công tắc trên màn nhập tin</a></li>
+    </ul>
+  </aside>
+</div>
+</body>
+</html>
