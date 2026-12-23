@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cách ghi tin – Hướng dẫn Btass</title>
+<link rel="icon" href="favicon.png">
+<meta name="theme-color" content="#ffffff">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="style.css">
+<script src="search-index.js" defer></script>
+<script src="guide.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#content">Bỏ qua, tới nội dung</a>
+<header class="topbar">
+  <button class="icon-btn menu-btn" type="button" aria-label="Mở danh mục" aria-controls="sidebar" aria-expanded="false"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+  <a class="brand" href="index.html"><img src="logo.png" alt="" width="24" height="24"><span class="brand-name">Btass</span><span class="brand-sub">Hướng dẫn</span></a>
+  <button class="icon-btn search-icon" type="button" data-search aria-label="Tìm kiếm"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m20 20-4.2-4.2"/></svg></button>
+</header>
+<div class="layout">
+  <aside class="sidebar" id="sidebar" aria-label="Danh mục hướng dẫn">
+    <button class="search-trigger" type="button" data-search><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m20 20-4.2-4.2"/></svg><span>Tìm kiếm</span><kbd data-kbd>Ctrl K</kbd></button>
+    <nav class="nav">
+      <div class="nav-group"><p class="nav-label">Bắt đầu</p><ul><li><a href="index.html">Bạn là ai?</a></li><li><a href="bat-dau.html">Bắt đầu</a></li><li><a href="cu-phap.html" class="on" aria-current="page">Cách ghi tin</a></li><li><a href="cac-goi.html">Các gói</a></li></ul></div>
+      <div class="nav-group"><p class="nav-label">Ghi sổ bằng Danh bạ</p><ul><li><a href="danh-ba.html">Khách &amp; Chủ</a></li><li><a href="du-chuan.html">Dư chuẩn</a></li><li><a href="ty-le.html">Tỷ lệ</a></li><li><a href="cai-dat-tin.html">Cài đặt tin</a></li></ul></div>
+      <div class="nav-group"><p class="nav-label">Nhận tin tự động</p><ul><li><a href="bot.html">Bot</a></li><li><a href="telegram.html">Bot Telegram</a></li></ul></div>
+      <div class="nav-group"><p class="nav-label">Xem kết quả, cài đặt</p><ul><li><a href="ket-qua.html">Kết quả xổ số</a></li><li><a href="cai-dat.html">Cài đặt</a></li></ul></div>
+    </nav>
+    <p class="sidebar-foot">Cần hỗ trợ? <a href="https://t.me/btasshelp">Telegram @btasshelp</a></p>
+  </aside>
+  <div class="scrim" data-close-drawer></div>
+  <main id="content" class="content">
+    <nav class="breadcrumbs" aria-label="Breadcrumb"><a href="index.html">Hướng dẫn</a><span class="sep" aria-hidden="true">/</span><span>Bắt đầu</span><span class="sep" aria-hidden="true">/</span><span aria-current="page">Cách ghi tin</span></nav>
+    <article class="prose">
+<h1>Cách ghi tin</h1>
+<p class="lead">Mọi cách ghi app đọc được, và tin mẫu để chép.</p>
+<p>Mỗi tin ghi theo thứ tự: <b>đài</b>, <b>số</b>, <b>kiểu chơi</b>, <b>tiền</b>. Ví dụ <code>tn 12 34 b 10n</code>: đài Tây
+Ninh, số 12 và 34, bao lô, mỗi số 10 nghìn. Miền Bắc không cần ghi đài.</p>
+<div class="tip">Một kiểu có nhiều cách ghi thì chọn cách nào cũng được, app hiểu như nhau.</div>
+
+<h2 id="dai">Đài</h2>
+<div class="table-wrap"><table>
+<tr><th>Tên</th><th>Cách ghi</th></tr>
+<tr><td><b>Số đài</b></td><td><code>d</code>, <code>dai</code><span class="note">Ví dụ: 1d là 1 đài chính<br>2d là 2 đài (chính và phụ)</span></td></tr>
+<tr><td><b>Tên đài</b></td><td>Ghi mã đài<span class="note">Ví dụ: HCM là TP.HCM</span></td></tr>
+</table></div>
+
+<h2 id="keo">Kéo số</h2>
+<p>Kéo là ghi số đầu và số cuối, app tự điền các số ở giữa.</p>
+<div class="table-wrap"><table>
+<tr><th>Tên</th><th>Cách ghi</th></tr>
+<tr><td><b>Kéo tăng dần</b></td><td><code>k</code>, <code>keo</code>, <code>den</code>, <code>de</code><span class="note">Ví dụ: 11k19 (11, 12, 13, 14, 15, 16, 17, 18, 19)</span></td></tr>
+<tr><td><b>Kéo hàng chục</b></td><td><code>khc</code>, <code>keohc</code><span class="note">Ví dụ: 08khc98 (08, 18, 28, 38, 48, 58, 68, 78, 88, 98)</span></td></tr>
+<tr><td><b>Kéo hàng trăm</b></td><td><code>kht</code>, <code>keoht</code><span class="note">Ví dụ: 088kht988 (088, 188, 288, 388, 488, 588, 688, 788, 888, 988)</span></td></tr>
+<tr><td><b>Kéo hàng ngàn</b></td><td><code>khn</code>, <code>keohn</code><span class="note">Ví dụ: 0888khn9888 (0888, 1888, 2888, 3888, 4888, 5888, 6888, 7888, 8888, 9888)</span></td></tr>
+<tr><td><b>Kéo chẵn</b></td><td><code>kc</code>, <code>kchan</code>, <code>keoc</code>, <code>keochan</code></td></tr>
+<tr><td><b>Kéo lẻ</b></td><td><code>kl</code>, <code>kle</code>, <code>keol</code>, <code>keole</code></td></tr>
+<tr><td><b>Kéo chẵn chẵn</b></td><td><code>kcc</code>, <code>kchanchan</code>, <code>keocc</code>, <code>keochanchan</code></td></tr>
+<tr><td><b>Kéo chẵn lẻ</b></td><td><code>kcl</code>, <code>kchanle</code>, <code>keocl</code>, <code>keochanle</code></td></tr>
+<tr><td><b>Kéo lẻ lẻ</b></td><td><code>kll</code>, <code>klele</code>, <code>keoll</code>, <code>keolele</code></td></tr>
+<tr><td><b>Kéo lẻ chẵn</b></td><td><code>klc</code>, <code>klechan</code>, <code>keolc</code>, <code>keolechan</code></td></tr>
+<tr><td><b>Kéo giáp</b></td><td><code>kg</code>, <code>keogiap</code></td></tr>
+<tr><td><b>Kéo ko giáp</b></td><td><code>kkg</code>, <code>keokogiap</code>, <code>keokhonggiap</code></td></tr>
+</table></div>
+
+<h2 id="kieu-choi">Kiểu chơi</h2>
+<div class="table-wrap"><table>
+<tr><th>Tên</th><th>Cách ghi</th></tr>
+<tr><td><b>Đầu đuôi</b></td><td><code>dd</code>, <code>dc</code>, <code>daudui</code>, <code>dauduoi</code>, <code>daucui</code>, <code>daucuoi</code><span class="note"><code>dc</code> chỉ là đầu đuôi khi bật công tắc <a href="cai-dat-tin.html#cong-tac">"dc" là đầu cuối</a>. Bình thường <code>dc</code> là đài chính.</span></td></tr>
+<tr><td><b>Bao lo</b></td><td><code>b</code>, <code>bl</code>, <code>lo</code>, <code>blo</code>, <code>bao</code>, <code>baolo</code></td></tr>
+<tr><td><b>Sáu lo</b></td><td><code>saulo</code>, <code>bsaulo</code>, <code>baosaulo</code>, <code>sau</code></td></tr>
+<tr><td><b>Bảy lo</b></td><td><code>baylo</code>, <code>bbaylo</code>, <code>baobaylo</code>, <code>bay</code>, <code>baobay</code>, <code>b7lo</code>, <code>bao7lo</code></td></tr>
+<tr><td><b>Tám lo</b></td><td><code>tamlo</code>, <code>btamlo</code>, <code>baotamlo</code>, <code>tam</code><span class="note">Chỉ dùng cho Miền Bắc.</span></td></tr>
+<tr><td><b>Đầu</b></td><td><code>dau</code></td></tr>
+<tr><td><b>Đuôi</b></td><td><code>dui</code>, <code>duoi</code>, <code>cui</code>, <code>cuoi</code></td></tr>
+<tr><td><b>Xỉu chủ</b></td><td><code>xc</code>, <code>x</code>, <code>xchu</code>, <code>xiuchu</code>, <code>xiu</code>, <code>tl</code>, <code>tlo</code>, <code>tieulo</code></td></tr>
+<tr><td><b>Xỉu đầu</b></td><td><code>xdau</code>, <code>xcdau</code>, <code>xchudau</code>, <code>xiuchudau</code>, <code>xiudau</code>, <code>tldau</code>, <code>tlodau</code>, <code>tieulodau</code></td></tr>
+<tr><td><b>Xỉu đuôi</b></td><td><code>xdui</code>, <code>xcdui</code>, <code>xchudui</code>, <code>xiuchudui</code>, <code>xduoi</code>, <code>xcduoi</code>, <code>xchuduoi</code>, <code>xiuchuduoi</code>, <code>xiudui</code>, <code>xiuduoi</code>, <code>tldui</code>, <code>tlodui</code>, <code>tieulodui</code>, <code>tlduoi</code>, <code>tloduoi</code>, <code>tieuloduoi</code></td></tr>
+<tr><td><b>Bao đảo</b></td><td><code>db</code>, <code>dbl</code>, <code>dlo</code>, <code>dbao</code>, <code>dbaolo</code>, <code>bld</code>, <code>lod</code>, <code>baod</code>, <code>baolod</code></td></tr>
+<tr><td><b>Xỉu đảo</b></td><td><code>dxc</code>, <code>dxchu</code>, <code>dxiuchu</code>, <code>xcd</code>, <code>xd</code>, <code>xchud</code>, <code>xiuchud</code>, <code>tld</code>, <code>tlod</code>, <code>tieulod</code></td></tr>
+<tr><td><b>Đá thẳng</b></td><td><code>dat</code>, <code>dathang</code></td></tr>
+<tr><td><b>Đá xiên</b></td><td><code>dax</code>, <code>dx</code>, <code>daxien</code>, <code>dxv</code></td></tr>
+<tr><td><b>Đá cặp thẳng</b></td><td><code>dacapt</code>, <code>dacapthang</code>, <code>dcapt</code>, <code>dcapthang</code></td></tr>
+<tr><td><b>Đá cặp xiên</b></td><td><code>dacapx</code>, <code>dacapxien</code>, <code>dcapx</code>, <code>dcapxien</code></td></tr>
+<tr><td><b>Lo đặc biệt</b></td><td><code>lodb</code>, <code>locuoi</code>, <code>dbiet</code>, <code>dacbiet</code>, <code>lodbiet</code>, <code>lodacbiet</code></td></tr>
+<tr><td><b>Xiên MB</b></td><td><code>xienlo</code>, <code>xilo</code></td></tr>
+<tr><td><b>Xiên 2</b></td><td><code>xihai</code>, <code>xilohai</code>, <code>xienlohai</code></td></tr>
+<tr><td><b>Xiên 3</b></td><td><code>xiba</code>, <code>xiloba</code>, <code>xienloba</code></td></tr>
+<tr><td><b>Xiên 4</b></td><td><code>xibon</code>, <code>xilobon</code>, <code>xienlobon</code></td></tr>
+</table></div>
+<p>Ghi <code>da</code> thì app tự chọn: 1 đài hoặc Miền Bắc là đá thẳng, từ 2 đài trở lên là đá xiên.</p>
+
+<h2 id="dao">Đảo</h2>
+<p>Thêm <code>dao</code> phía sau kiểu chơi.</p>
+<div class="table-wrap"><table>
+<tr><th>Tên</th><th>Cách ghi</th></tr>
+<tr><td><b>Đảo</b></td><td><code>dao</code><span class="note">Ví dụ: Thêm &quot;dao&quot; phía sau<br>bdao, xcdao, xdaudao, xduidao</span></td></tr>
+</table></div>
+
+<h2 id="tin-mau">Tin mẫu</h2>
+<p><code>TN</code>: Tây Ninh, <code>AG</code>: An Giang, <code>BT</code>: Bình Thuận. Ba đài này xổ thứ Năm. Ngày khác thì đổi sang đài của ngày đó.</p>
+<div class="table-wrap"><table>
+<tr><th>Mẫu</th><th>Tin</th></tr>
+<tr><td>Đầu đuôi dạng rút gọn<span class="note">Phải bật công tắc <a href="cai-dat-tin.html#cong-tac">Ghi tắt đầu đuôi bằng dấu "-"</a>. Miền Nam, Miền Trung ghi thêm đài ở đầu tin.</span></td><td><code>11-100-100 12-100-50</code></td></tr>
+<tr><td>Ghi đài chính - cách 1</td><td><code>dc 11 b 50n dd 100n</code></td></tr>
+<tr><td>Ghi đài chính - cách 2</td><td><code>1d 11 b 50n dd 100n</code></td></tr>
+<tr><td>Ghi đài chính - cách 3</td><td><code>TN 11 b 50n dd 100n</code></td></tr>
+<tr><td>Ghi 2 đài chính và phụ - cách 1</td><td><code>2d 11 b 50n dd 100n</code></td></tr>
+<tr><td>Ghi 2 đài chính và phụ - cách 2</td><td><code>TN AG 11 b 50n dd 100n</code></td></tr>
+<tr><td>Ghi 3 đài - cách 1</td><td><code>3d 11 12 b 50n da 50n dd 100n</code></td></tr>
+<tr><td>Ghi 3 đài - cách 2</td><td><code>TN AG BT 11 12 b 50n da 50n dd 100n</code></td></tr>
+<tr><td>Ghi nhiều đài - loại 1</td><td><code>TN 11 b 50n dd 100n AG 12 13 b 50n da 50n dd 100n BT 12 13 b 50n da 50n dd 100n</code></td></tr>
+<tr><td>Ghi nhiều đài - loại 2</td><td><code>2d 11 b 50n dd 100n TN 12 13 b 50n da 50n dd 100n AG 12 13 b 50n da 50n dd 100n</code></td></tr>
+<tr><td>Ghi nhiều đài - loại 3</td><td><code>3d 11 b 50n dd 100n TN 12 13 b 50n da 50n dd 100n AG 12 13 b 50n da 50n dd 100n</code></td></tr>
+</table></div>
+<p>Khách ghi kiểu riêng thì xem <a href="cai-dat-tin.html">Cài đặt tin</a>.</p>
+    </article>
+    <nav class="pager" aria-label="Chuyển trang"><a class="pager-prev" href="bat-dau.html" rel="prev"><span class="pager-dir">Trang trước</span><span class="pager-title">Bắt đầu</span></a><a class="pager-next" href="cac-goi.html" rel="next"><span class="pager-dir">Trang tiếp</span><span class="pager-title">Các gói</span></a></nav>
+    <footer class="site-foot">Btass · Hướng dẫn sử dụng. Cần hỗ trợ: Telegram <a href="https://t.me/btasshelp">@btasshelp</a>.</footer>
+  </main>
+  <aside class="toc" aria-label="Trên trang này">
+    <p class="toc-label">Trên trang này</p>
+    <ul>
+      <li><a href="#dai">Đài</a></li>
+      <li><a href="#keo">Kéo số</a></li>
+      <li><a href="#kieu-choi">Kiểu chơi</a></li>
+      <li><a href="#dao">Đảo</a></li>
+      <li><a href="#tin-mau">Tin mẫu</a></li>
+    </ul>
+  </aside>
+</div>
+</body>
+</html>
